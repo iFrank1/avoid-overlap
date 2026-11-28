@@ -20,7 +20,7 @@ export function chocan(a, b) {
  * @param {number} limite
  * @returns {Seccion[][]}
  */
-export function generarHorarios(materiasElegidas, secciones, limite = 200) {
+export function generarHorarios(materiasElegidas, secciones, limite = 200, prefs = {}) {
   if (materiasElegidas.length === 0) return [[]];
 
   // Agrupar por materia, filtrar sólo las elegidas
@@ -51,19 +51,22 @@ export function generarHorarios(materiasElegidas, secciones, limite = 200) {
   }
 
   backtrack(0, []);
-  return resultados.sort((a, b) => puntuar(a) - puntuar(b));
+  return resultados.sort((a, b) => puntuar(a, prefs) - puntuar(b, prefs));
 }
 
 /**
- * Calcula la penalización de un horario. Menor es mejor.
- * Criterios: huecos entre clases, días con una sola clase, inicio antes de 07:30 (450 min).
+ * Calcula la puntuación de un horario considerando preferencias opcionales.
+ * Menor es mejor.
  * @param {Seccion[]} horario
+ * @param {{ noTemprano?: boolean, diasLibres?: boolean, sinHuecos?: boolean }} [prefs]
  * @returns {number}
  */
-export function puntuar(horario) {
+export function puntuar(horario, prefs = {}) {
   if (horario.length === 0) return 0;
 
-  let penalizacion = 0;
+  let puntuacion = 0;
+
+  const DIAS_SEMANA = ['L', 'M', 'X', 'J', 'V', 'S'];
 
   // Agrupar secciones por día
   const porDia = new Map();
@@ -78,18 +81,38 @@ export function puntuar(horario) {
     // Ordenar por inicio
     bloques.sort((a, b) => a.inicio - b.inicio);
 
-    // Día con una sola clase: penalizar
-    if (bloques.length === 1) penalizacion += 10;
+    // Día con una sola clase: penalizar (criterio base)
+    if (bloques.length === 1) puntuacion += 10;
 
-    // Sumar huecos entre clases consecutivas
+    // Horas muertas entre clases: -1 por cada 60 min de hueco
     for (let i = 1; i < bloques.length; i++) {
       const hueco = bloques[i].inicio - bloques[i - 1].fin;
-      if (hueco > 0) penalizacion += hueco;
+      if (hueco > 0) {
+        if (prefs.sinHuecos) {
+          puntuacion -= Math.floor(hueco / 60);
+        } else {
+          puntuacion += hueco; // comportamiento original
+        }
+      }
     }
 
-    // Inicio antes de 07:30 (450 min)
-    if (bloques[0].inicio < 450) penalizacion += 20;
+    // Inicio antes de 07:30 (450 min): penalización base
+    if (bloques[0].inicio < 450) puntuacion += 20;
+
+    // prefs.noTemprano: -10 por cada clase que empiece antes de 08:00 (480 min)
+    if (prefs.noTemprano) {
+      for (const bloque of bloques) {
+        if (bloque.inicio < 480) puntuacion -= 10;
+      }
+    }
   }
 
-  return penalizacion;
+  // prefs.diasLibres: +15 por cada día de la semana sin clases
+  if (prefs.diasLibres) {
+    const diasConClase = porDia.size;
+    const diasLibres = DIAS_SEMANA.length - diasConClase;
+    puntuacion += diasLibres * 15;
+  }
+
+  return puntuacion;
 }

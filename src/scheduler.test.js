@@ -102,4 +102,20 @@ describe('puntuar', () => {
   it('devuelve un número ≥ 0', () => {
     expect(puntuar([s(['L'], 600, 700)])).toBeGreaterThanOrEqual(0);
   });
+
+  it('prefs.noTemprano: resta 10 por clase que empieza antes de 08:00 (480 min)', () => {
+    // clase a las 07:00 (inicio=420 < 480) → debe restar 10
+    const sinPref = puntuar([s(['L'], 420, 540)]);
+    const conPref = puntuar([s(['L'], 420, 540)], { noTemprano: true });
+    expect(conPref).toBeLessThan(sinPref);
+    expect(sinPref - conPref).toBe(10);
+  });
+
+  it('prefs.diasLibres: suma 15 por cada día sin clases', () => {
+    // 1 sección sólo el Lunes → 5 días libres (M X J V S) → +75
+    const horario = [s(['L'], 600, 700)];
+    const sinPref = puntuar(horario);
+    const conPref = puntuar(horario, { diasLibres: true });
+    expect(conPref - sinPref).toBe(5 * 15); // 75
+  });
 });
