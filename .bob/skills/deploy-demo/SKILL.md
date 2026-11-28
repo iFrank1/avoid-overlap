@@ -1,6 +1,11 @@
 ---
 name: deploy-demo
-description: Usa este skill cuando necesites hacer deploy de la app a GitHub Pages o Vercel, o cuando el usuario diga "subir demo", "publicar", "deploy" o "ver en produccion".
+description: >-
+  Usa este skill cuando necesites hacer deploy de la app a GitHub Pages o
+  Vercel, o cuando el usuario diga "subir demo", "publicar", "deploy" o "ver en
+  produccion".
+metadata:
+  disable-model-invocation: false
 ---
 
 # deploy-demo
