@@ -1,5 +1,6 @@
 // ui.js — interacción DOM, sin lógica de negocio
-import { generarHorarios } from './scheduler.js';
+import { generarHorarios, mejorParcial } from './scheduler.js';
+let parcial = null; // { incluidas, fuera } cuando no caben todas
 import { disponibles, avance, excedeCreditos, cargarAprobadas, guardarAprobadas } from './trayectoria.js';
 import { initMapaUI } from './mapaUI.js';
 import { normalizar, estado as estadoMapa } from './mapa.js';
@@ -347,6 +348,14 @@ btnGenerate.addEventListener('click', () => {
     sinHuecos: prefSinHuecos.checked,
   };
   horarios = generarHorarios(selectedMaterias, secciones, 200, prefs);
+  parcial = null;
+  if (horarios.length === 0 && selectedMaterias.length > 1) {
+    const r = mejorParcial(selectedMaterias, secciones, 50, prefs);
+    if (r.incluidas > 0) {
+      horarios = r.horarios;
+      parcial = { incluidas: r.incluidas, fuera: r.fuera };
+    }
+  }
   currentIdx = 0;
   renderResults();
 });
@@ -364,7 +373,9 @@ function renderResults() {
     return;
   }
   const total = horarios.length;
-  resultsCount.textContent = `${total} horario${total !== 1 ? 's' : ''} sin choques`;
+  resultsCount.textContent = parcial
+    ? `No caben las ${selectedMaterias.length} sin choques. Mejor opción: ${parcial.incluidas} de ${selectedMaterias.length} materias (${total} horario${total !== 1 ? 's' : ''}). Queda fuera: ${parcial.fuera[currentIdx].join(', ')}`
+    : `${total} horario${total !== 1 ? 's' : ''} sin choques`;
   navLabel.textContent = `${currentIdx + 1} / ${total}`;
   btnPrev.disabled = currentIdx === 0;
   btnNext.disabled = currentIdx === total - 1;

@@ -7,6 +7,12 @@
  * @returns {boolean}
  */
 export function chocan(a, b) {
+  // Si hay bloques reales por día, compara bloque contra bloque (más preciso)
+  if (Array.isArray(a.bloques) && Array.isArray(b.bloques) && a.bloques.length && b.bloques.length) {
+    return a.bloques.some((p) =>
+      b.bloques.some((q) => p.dia === q.dia && p.inicio < q.fin && q.inicio < p.fin)
+    );
+  }
   const comparteDia = a.dias.some((d) => b.dias.includes(d));
   if (!comparteDia) return false;
   // Solapan si inicio < fin del otro Y fin > inicio del otro
@@ -115,4 +121,45 @@ export function puntuar(horario, prefs = {}) {
   }
 
   return puntuacion;
+}
+
+/**
+ * Si no caben todas las materias sin choques, busca los horarios que incluyan
+ * el MAYOR número posible de ellas. Devuelve también qué materias quedaron fuera.
+ * @returns {{ horarios: Seccion[][], incluidas: number, fuera: string[][] }}
+ */
+export function mejorParcial(materiasElegidas, secciones, limite = 50, prefs = {}) {
+  const candidatos = materiasElegidas.map((m) => secciones.filter((s) => s.materia === m));
+  let mejor = 0;
+  let resultados = [];
+  let pasos = 0;
+  function bt(i, actual, omitidas) {
+    if (++pasos > 200000) return;
+    // poda: aunque metiera todas las restantes no supera al mejor
+    if (actual.length + (materiasElegidas.length - i) < mejor) return;
+    if (i === materiasElegidas.length) {
+      if (actual.length > mejor) { mejor = actual.length; resultados = []; }
+      if (actual.length === mejor && resultados.length < limite) {
+        resultados.push({ horario: [...actual], fuera: [...omitidas] });
+      }
+      return;
+    }
+    for (const sec of candidatos[i]) {
+      if (!actual.some((s) => chocan(s, sec))) {
+        actual.push(sec);
+        bt(i + 1, actual, omitidas);
+        actual.pop();
+      }
+    }
+    omitidas.push(materiasElegidas[i]);
+    bt(i + 1, actual, omitidas);
+    omitidas.pop();
+  }
+  bt(0, [], []);
+  resultados.sort((a, b) => puntuar(a.horario, prefs) - puntuar(b.horario, prefs));
+  return {
+    horarios: resultados.map((r) => r.horario),
+    incluidas: mejor,
+    fuera: resultados.map((r) => r.fuera),
+  };
 }

@@ -119,3 +119,21 @@ describe('puntuar', () => {
     expect(conPref - sinPref).toBe(5 * 15); // 75
   });
 });
+
+import { chocan as chocanBloques } from './scheduler.js';
+import { test as t2, expect as e2 } from 'vitest';
+t2('bloques: mismo día a distinta hora en otro día no choca (sin falso positivo)', () => {
+  const a = { dias: ['L', 'A'], inicio: 540, fin: 659, bloques: [{ dia: 'L', inicio: 600, fin: 659 }, { dia: 'A', inicio: 540, fin: 659 }] };
+  const b = { dias: ['L'], inicio: 540, fin: 599, bloques: [{ dia: 'L', inicio: 540, fin: 599 }] };
+  e2(chocanBloques(a, b)).toBe(false);
+});
+
+import { mejorParcial } from './scheduler.js';
+t2('mejorParcial: si dos materias siempre chocan, devuelve horarios con el máximo posible y dice cuál queda fuera', () => {
+  const sec = (materia, nrc, dia, ini, fin) => ({ materia, nrc, dias: [dia], inicio: ini, fin, bloques: [{ dia, inicio: ini, fin }] });
+  const secciones = [sec('A', '1', 'L', 600, 659), sec('B', '2', 'L', 600, 659), sec('C', '3', 'M', 600, 659)];
+  const r = mejorParcial(['A', 'B', 'C'], secciones);
+  e2(r.incluidas).toBe(2);
+  e2(r.horarios.length).toBe(2);
+  e2(r.fuera.every((f) => f.length === 1 && (f[0] === 'A' || f[0] === 'B'))).toBe(true);
+});
