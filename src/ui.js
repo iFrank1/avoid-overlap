@@ -1,6 +1,8 @@
 // ui.js — interacción DOM, sin lógica de negocio
 import { generarHorarios } from './scheduler.js';
 import { disponibles, avance, excedeCreditos, cargarAprobadas, guardarAprobadas } from './trayectoria.js';
+import { initMapaUI } from './mapaUI.js';
+import { normalizar } from './mapa.js';
 
 // ===== Constantes =====
 // En el PDF oficial de la FCC, miércoles = 'A'
@@ -53,6 +55,7 @@ const prefSinHuecos = document.getElementById('pref-sin-huecos');
 const appTabsEl = document.getElementById('app-tabs');
 const tabHorarios = document.getElementById('tab-horarios');
 const tabTrayectoria = document.getElementById('tab-trayectoria');
+const tabMapa = document.getElementById('tab-mapa');
 const progressBar = document.getElementById('progress-bar');
 const progressInfo = document.getElementById('progress-info');
 const hitosWrap = document.getElementById('hitos-wrap');
@@ -118,6 +121,21 @@ Promise.all([
     planICC = null;
     document.querySelector('.app-tab[data-tab="trayectoria"]')?.classList.add('hidden');
   }
+  // Inicializar mapa curricular
+  try {
+    const normedMap = new Map();
+    for (const sec of allSecciones) {
+      const normed = normalizar(sec.materia);
+      if (!normedMap.has(normed)) normedMap.set(normed, sec.materia);
+    }
+    initMapaUI({
+      seccionesNormalizadas: Array.from(normedMap.keys()),
+      nombreOriginalMap: normedMap,
+      onAddMateria: (nombre) => addMateria(nombre),
+    });
+  } catch (e) {
+    console.error('MapaUI:', e);
+  }
 }).catch((err) => {
   document.getElementById('app').innerHTML =
     `<p class="status-msg">Error al cargar datos: ${err.message}</p>`;
@@ -140,13 +158,10 @@ appTabsEl.addEventListener('click', (e) => {
   if (!tab) return;
   document.querySelectorAll('.app-tab').forEach((t) => t.classList.remove('active'));
   tab.classList.add('active');
-  if (tab.dataset.tab === 'trayectoria') {
-    tabHorarios.classList.add('hidden');
-    tabTrayectoria.classList.remove('hidden');
-  } else {
-    tabTrayectoria.classList.add('hidden');
-    tabHorarios.classList.remove('hidden');
-  }
+  const name = tab.dataset.tab;
+  tabHorarios.classList.toggle('hidden', name !== 'horarios');
+  tabTrayectoria.classList.toggle('hidden', name !== 'trayectoria');
+  tabMapa.classList.toggle('hidden', name !== 'mapa');
 });
 
 // ===== Selector de carrera =====

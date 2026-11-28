@@ -674,3 +674,216 @@ footer a:hover {
     min-width: 200px;
   }
 }
+
+/* ===== Mapa curricular ===== */
+.mapa-header {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  flex-wrap: wrap;
+  margin-bottom: 1rem;
+  padding-bottom: 0.75rem;
+  border-bottom: 1px solid var(--border);
+}
+
+.mapa-stat {
+  font-size: 0.9rem;
+  color: var(--text);
+  font-weight: 600;
+}
+
+.mapa-hito {
+  font-size: 0.78rem;
+  font-weight: 600;
+  padding: 0.2rem 0.6rem;
+  border-radius: 999px;
+}
+
+.mapa-hito.alcanzado {
+  background: #d1fae5;
+  color: #065f46;
+}
+
+.mapa-hito.pendiente {
+  background: var(--surface);
+  color: var(--muted);
+  border: 1px solid var(--border);
+}
+
+/* Scroll horizontal en móvil */
+.mapa-scroll {
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+.mapa-grid {
+  min-width: 720px;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Bandas de nivel */
+.mapa-bandas {
+  display: grid;
+  grid-template-columns: repeat(9, 1fr);
+  gap: 0.25rem;
+  margin-bottom: 0.25rem;
+}
+
+.mapa-banda {
+  padding: 0.3rem 0.5rem;
+  font-size: 0.72rem;
+  font-weight: 700;
+  text-align: center;
+  border-radius: var(--radius) var(--radius) 0 0;
+  line-height: 1.4;
+}
+
+.mapa-banda.basico {
+  background: #eff6ff;
+  color: #1e40af;
+  border: 1px solid #bfdbfe;
+  border-bottom: none;
+}
+
+.mapa-banda.formativo {
+  background: #faf5ff;
+  color: #6d28d9;
+  border: 1px solid #ddd6fe;
+  border-bottom: none;
+}
+
+/* Encabezados de semestre */
+.mapa-semestre-headers {
+  display: grid;
+  grid-template-columns: repeat(9, 1fr);
+  gap: 0.25rem;
+  margin-bottom: 0.25rem;
+}
+
+.mapa-sem-header {
+  font-size: 0.72rem;
+  font-weight: 700;
+  text-align: center;
+  color: var(--muted);
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+  padding: 0.2rem 0;
+}
+
+/* Columnas de materias */
+.mapa-cols {
+  display: grid;
+  grid-template-columns: repeat(9, 1fr);
+  gap: 0.25rem;
+  align-items: start;
+}
+
+.mapa-col {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+/* Botón de materia */
+.mapa-materia {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.15rem;
+  width: 100%;
+  padding: 0.4rem 0.5rem;
+  border: 1.5px solid var(--border);
+  border-radius: var(--radius);
+  background: var(--surface);
+  font-size: 0.72rem;
+  text-align: left;
+  position: relative;
+  transition: opacity 0.15s, outline 0.1s;
+  cursor: pointer;
+  line-height: 1.3;
+}
+
+.mapa-materia:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 1px;
+}
+
+.mat-nombre {
+  font-weight: 600;
+  word-break: break-word;
+}
+
+.mat-creditos {
+  font-size: 0.65rem;
+  color: var(--muted);
+  margin-top: 0.1rem;
+}
+
+.mat-verificar {
+  color: #f59e0b;
+  font-size: 0.75rem;
+  margin-left: 2px;
+  cursor: help;
+}
+
+/* Punto "se ofrece" */
+.mat-ofrecida {
+  display: inline-block;
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #10b981;
+  margin-top: 0.15rem;
+  flex-shrink: 0;
+  title: "Se ofrece en Otoño 2026";
+}
+
+/* Botón "+" para agregar al generador */
+.mat-add-btn {
+  position: absolute;
+  top: 2px;
+  right: 2px;
+  width: 16px;
+  height: 16px;
+  font-size: 0.7rem;
+  line-height: 1;
+  padding: 0;
+  background: var(--accent);
+  color: #fff;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+  transition: opacity 0.15s;
+  border: none;
+  cursor: pointer;
+}
+
+.mapa-materia:hover .mat-add-btn,
+.mapa-materia:focus-within .mat-add-btn {
+  opacity: 1;
+}
+
+/* Estado: bloqueada muestra candado */
+.mapa-materia.bloqueada::after {
+  content: '🔒';
+  position: absolute;
+  bottom: 2px;
+  right: 3px;
+  font-size: 0.6rem;
+  line-height: 1;
+  opacity: 0.6;
+}
+
+/* Highlight de relacionadas */
+.mapa-materia.rel-highlight {
+  outline: 2px solid var(--accent);
+  outline-offset: 1px;
+  opacity: 1 !important;
+}
+
+.mapa-materia.rel-dim {
+  opacity: 0.3;
+}
