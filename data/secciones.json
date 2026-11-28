@@ -1,0 +1,5301 @@
+{
+ "periodo": "Otoño 2026",
+ "campus": "CU San Manuel",
+ "fuente": "https://secreacademica.cs.buap.mx/horarios/Otono2026/SECCIONES_CON_CUPO_OTONO_2026_CU_SAN_MANUEL.pdf",
+ "secciones": [
+  {
+   "nrc": "25085",
+   "clave": "CCOS 005",
+   "materia": "Ensamblador",
+   "seccion": "OO1",
+   "programas": [
+    "CCO",
+    "ICC"
+   ],
+   "bloques": [
+    {
+     "dia": "L",
+     "inicio": 600,
+     "fin": 659
+    },
+    {
+     "dia": "A",
+     "inicio": 540,
+     "fin": 659
+    },
+    {
+     "dia": "J",
+     "inicio": 540,
+     "fin": 659
+    }
+   ]
+  },
+  {
+   "nrc": "24780",
+   "clave": "CCOS 008",
+   "materia": "Calculo Integral",
+   "seccion": "OO6",
+   "programas": [
+    "CCO",
+    "ICC"
+   ],
+   "bloques": [
+    {
+     "dia": "L",
+     "inicio": 540,
+     "fin": 599
+    },
+    {
+     "dia": "M",
+     "inicio": 540,
+     "fin": 659
+    },
+    {
+     "dia": "V",
+     "inicio": 540,
+     "fin": 659
+    }
+   ]
+  },
+  {
+   "nrc": "40283",
+   "clave": "CCOS 008",
+   "materia": "Calculo Integral",
+   "seccion": "OO1",
+   "programas": [
+    "CCO",
+    "ICC"
+   ],
+   "bloques": [
+    {
+     "dia": "L",
+     "inicio": 780,
+     "fin": 839
+    },
+    {
+     "dia": "M",
+     "inicio": 780,
+     "fin": 899
+    },
+    {
+     "dia": "V",
+     "inicio": 780,
+     "fin": 899
+    }
+   ]
+  },
+  {
+   "nrc": "22423",
+   "clave": "CCOS 009",
+   "materia": "Estructuras Discretas",
+   "seccion": "OO1",
+   "programas": [
+    "CCO"
+   ],
+   "bloques": [
+    {
+     "dia": "L",
+     "inicio": 840,
+     "fin": 899
+    },
+    {
+     "dia": "A",
+     "inicio": 780,
+     "fin": 899
+    },
+    {
+     "dia": "J",
+     "inicio": 780,
+     "fin": 899
+    }
+   ]
+  },
+  {
+   "nrc": "22027",
+   "clave": "CCOS 011",
+   "materia": "Circuitos Electricos",
+   "seccion": "OO2",
+   "programas": [
+    "CCO"
+   ],
+   "bloques": [
+    {
+     "dia": "L",
+     "inicio": 420,
+     "fin": 479
+    },
+    {
+     "dia": "M",
+     "inicio": 420,
+     "fin": 539
+    },
+    {
+     "dia": "V",
+     "inicio": 420,
+     "fin": 539
+    }
+   ]
+  },
+  {
+   "nrc": "22049",
+   "clave": "CCOS 011",
+   "materia": "Circuitos Electricos",
+   "seccion": "OO3",
+   "programas": [
+    "CCO"
+   ],
+   "bloques": [
+    {
+     "dia": "L",
+     "inicio": 960,
+     "fin": 1019
+    },
+    {
+     "dia": "A",
+     "inicio": 900,
+     "fin": 1019
+    },
+    {
+     "dia": "J",
+     "inicio": 900,
+     "fin": 1019
+    }
+   ]
+  },
+  {
+   "nrc": "24364",
+   "clave": "CCOS 012",
+   "materia": "Logica Matematica",
+   "seccion": "OO1",
+   "programas": [
+    "CCO"
+   ],
+   "bloques": [
+    {
+     "dia": "L",
+     "inicio": 780,
+     "fin": 839
+    },
+    {
+     "dia": "M",
+     "inicio": 780,
+     "fin": 899
+    },
+    {
+     "dia": "V",
+     "inicio": 780,
+     "fin": 899
+    }
+   ]
+  },
+  {
+   "nrc": "25048",
+   "clave": "CCOS 013",
+   "materia": "Estructuras de Datos",
+   "seccion": "OO4",
+   "programas": [
+    "CCO",
+    "ICC"
+   ],
+   "bloques": [
+    {
+     "dia": "L",
+     "inicio": 900,
+     "fin": 959
+    },
+    {
+     "dia": "M",
+     "inicio": 900,
+     "fin": 1019
+    },
+    {
+     "dia": "V",
+     "inicio": 900,
+     "fin": 1019
+    }
+   ]
+  },
+  {
+   "nrc": "25073",
+   "clave": "CCOS 013",
+   "materia": "Estructuras de Datos",
+   "seccion": "OO3",
+   "programas": [
+    "CCO",
+    "ICC"
+   ],
+   "bloques": [
+    {
+     "dia": "L",
+     "inicio": 840,
+     "fin": 899
+    },
+    {
+     "dia": "A",
+     "inicio": 780,
+     "fin": 899
+    },
+    {
+     "dia": "J",
+     "inicio": 780,
+     "fin": 899
+    }
+   ]
+  },
+  {
+   "nrc": "25278",
+   "clave": "CCOS 013",
+   "materia": "Estructuras de Datos",
+   "seccion": "OO2",
+   "programas": [
+    "CCO",
+    "ICC"
+   ],
+   "bloques": [
+    {
+     "dia": "L",
+     "inicio": 600,
+     "fin": 659
+    },
+    {
+     "dia": "A",
+     "inicio": 540,
+     "fin": 659
+    },
+    {
+     "dia": "J",
+     "inicio": 540,
+     "fin": 659
+    }
+   ]
+  },
+  {
+   "nrc": "24338",
+   "clave": "CCOS 014",
+   "materia": "Lenguajes Formales y Automatas",
+   "seccion": "OO1",
+   "programas": [
+    "CCO"
+   ],
+   "bloques": [
+    {
+     "dia": "L",
+     "inicio": 840,
+     "fin": 899
+    },
+    {
+     "dia": "A",
+     "inicio": 780,
+     "fin": 899
+    },
+    {
+     "dia": "J",
+     "inicio": 780,
+     "fin": 899
+    }
+   ]
+  },
+  {
+   "nrc": "22076",
+   "clave": "CCOS 250",
+   "materia": "Circuitos Logicos",
+   "seccion": "OO1",
+   "programas": [
+    "CCO"
+   ],
+   "bloques": [
+    {
+     "dia": "L",
+     "inicio": 600,
+     "fin": 659
+    },
+    {
+     "dia": "A",
+     "inicio": 540,
+     "fin": 659
+    },
+    {
+     "dia": "J",
+     "inicio": 540,
+     "fin": 659
+    }
+   ]
+  },
+  {
+   "nrc": "22096",
+   "clave": "CCOS 250",
+   "materia": "Circuitos Logicos",
+   "seccion": "OO2",
+   "programas": [
+    "CCO"
+   ],
+   "bloques": [
+    {
+     "dia": "L",
+     "inicio": 1080,
+     "fin": 1139
+    },
+    {
+     "dia": "A",
+     "inicio": 1020,
+     "fin": 1139
+    },
+    {
+     "dia": "J",
+     "inicio": 1020,
+     "fin": 1139
+    }
+   ]
+  },
+  {
+   "nrc": "25535",
+   "clave": "CCOS 251",
+   "materia": "Probabilidad y Estadistica",
+   "seccion": "OO1",
+   "programas": [
+    "CCO",
+    "ICC"
+   ],
+   "bloques": [
+    {
+     "dia": "L",
+     "inicio": 540,
+     "fin": 599
+    },
+    {
+     "dia": "M",
+     "inicio": 540,
+     "fin": 659
+    },
+    {
+     "dia": "V",
+     "inicio": 540,
+     "fin": 659
+    }
+   ]
+  },
+  {
+   "nrc": "25568",
+   "clave": "CCOS 251",
+   "materia": "Probabilidad y Estadistica",
+   "seccion": "OO2",
+   "programas": [
+    "CCO",
+    "ICC"
+   ],
+   "bloques": [
+    {
+     "dia": "L",
+     "inicio": 780,
+     "fin": 839
+    },
+    {
+     "dia": "M",
+     "inicio": 780,
+     "fin": 899
+    },
+    {
+     "dia": "V",
+     "inicio": 780,
+     "fin": 899
+    }
+   ]
+  },
+  {
+   "nrc": "25579",
+   "clave": "CCOS 251",
+   "materia": "Probabilidad y Estadistica",
+   "seccion": "OO4",
+   "programas": [
+    "CCO",
+    "ICC"
+   ],
+   "bloques": [
+    {
+     "dia": "L",
+     "inicio": 600,
+     "fin": 659
+    },
+    {
+     "dia": "A",
+     "inicio": 540,
+     "fin": 659
+    },
+    {
+     "dia": "J",
+     "inicio": 540,
+     "fin": 659
+    }
+   ]
+  },
+  {
+   "nrc": "25595",
+   "clave": "CCOS 251",
+   "materia": "Probabilidad y Estadistica",
+   "seccion": "OO5",
+   "programas": [
+    "CCO",
+    "ICC"
+   ],
+   "bloques": [
+    {
+     "dia": "L",
+     "inicio": 480,
+     "fin": 539
+    },
+    {
+     "dia": "A",
+     "inicio": 420,
+     "fin": 539
+    },
+    {
+     "dia": "J",
+     "inicio": 420,
+     "fin": 539
+    }
+   ]
+  },
+  {
+   "nrc": "25609",
+   "clave": "CCOS 251",
+   "materia": "Probabilidad y Estadistica",
+   "seccion": "OO6",
+   "programas": [
+    "CCO",
+    "ICC"
+   ],
+   "bloques": [
+    {
+     "dia": "L",
+     "inicio": 420,
+     "fin": 479
+    },
+    {
+     "dia": "M",
+     "inicio": 420,
+     "fin": 539
+    },
+    {
+     "dia": "V",
+     "inicio": 420,
+     "fin": 539
+    }
+   ]
+  },
+  {
+   "nrc": "21408",
+   "clave": "CCOS 252",
+   "materia": "Sistemas Operativos I",
+   "seccion": "OO2",
+   "programas": [
+    "CCO",
+    "ICC"
+   ],
+   "bloques": [
+    {
+     "dia": "L",
+     "inicio": 720,
+     "fin": 779
+    },
+    {
+     "dia": "A",
+     "inicio": 660,
+     "fin": 779
+    },
+    {
+     "dia": "J",
+     "inicio": 660,
+     "fin": 779
+    }
+   ]
+  },
+  {
+   "nrc": "21577",
+   "clave": "CCOS 252",
+   "materia": "Sistemas Operativos I",
+   "seccion": "OO5",
+   "programas": [
+    "CCO",
+    "ICC"
+   ],
+   "bloques": [
+    {
+     "dia": "L",
+     "inicio": 540,
+     "fin": 599
+    },
+    {
+     "dia": "M",
+     "inicio": 540,
+     "fin": 659
+    },
+    {
+     "dia": "V",
+     "inicio": 540,
+     "fin": 659
+    }
+   ]
+  },
+  {
+   "nrc": "21620",
+   "clave": "CCOS 252",
+   "materia": "Sistemas Operativos I",
+   "seccion": "OO6",
+   "programas": [
+    "CCO",
+    "ICC"
+   ],
+   "bloques": [
+    {
+     "dia": "L",
+     "inicio": 1020,
+     "fin": 1079
+    },
+    {
+     "dia": "M",
+     "inicio": 1020,
+     "fin": 1139
+    },
+    {
+     "dia": "V",
+     "inicio": 1020,
+     "fin": 1139
+    }
+   ]
+  },
+  {
+   "nrc": "21679",
+   "clave": "CCOS 252",
+   "materia": "Sistemas Operativos I",
+   "seccion": "OO7",
+   "programas": [
+    "CCO",
+    "ICC"
+   ],
+   "bloques": [
+    {
+     "dia": "L",
+     "inicio": 840,
+     "fin": 899
+    },
+    {
+     "dia": "A",
+     "inicio": 780,
+     "fin": 899
+    },
+    {
+     "dia": "J",
+     "inicio": 780,
+     "fin": 899
+    }
+   ]
+  },
+  {
+   "nrc": "24421",
+   "clave": "CCOS 253",
+   "materia": "Progra. Concurrente y Paralela",
+   "seccion": "OO1",
+   "programas": [
+    "CCO"
+   ],
+   "bloques": [
+    {
+     "dia": "L",
+     "inicio": 840,
+     "fin": 899
+    },
+    {
+     "dia": "A",
+     "inicio": 780,
+     "fin": 899
+    },
+    {
+     "dia": "J",
+     "inicio": 780,
+     "fin": 899
+    }
+   ]
+  },
+  {
+   "nrc": "24437",
+   "clave": "CCOS 253",
+   "materia": "Progra. Concurrente y Paralela",
+   "seccion": "OO2",
+   "programas": [
+    "CCO"
+   ],
+   "bloques": [
+    {
+     "dia": "L",
+     "inicio": 660,
+     "fin": 719
+    },
+    {
+     "dia": "M",
+     "inicio": 660,
+     "fin": 779
+    },
+    {
+     "dia": "V",
+     "inicio": 660,
+     "fin": 779
+    }
+   ]
+  },
+  {
+   "nrc": "24578",
+   "clave": "CCOS 253",
+   "materia": "Progra. Concurrente y Paralela",
+   "seccion": "OO3",
+   "programas": [
+    "CCO"
+   ],
+   "bloques": [
+    {
+     "dia": "L",
+     "inicio": 840,
+     "fin": 899
+    },
+    {
+     "dia": "A",
+     "inicio": 780,
+     "fin": 899
+    },
+    {
+     "dia": "J",
+     "inicio": 780,
+     "fin": 899
+    }
+   ]
+  },
+  {
+   "nrc": "21775",
+   "clave": "CCOS 254",
+   "materia": "Sistemas Operativos II",
+   "seccion": "OO2",
+   "programas": [
+    "CCO",
+    "ICC"
+   ],
+   "bloques": [
+    {
+     "dia": "L",
+     "inicio": 600,
+     "fin": 659
+    },
+    {
+     "dia": "A",
+     "inicio": 540,
+     "fin": 659
+    },
+    {
+     "dia": "J",
+     "inicio": 540,
+     "fin": 659
+    }
+   ]
+  },
+  {
+   "nrc": "21868",
+   "clave": "CCOS 254",
+   "materia": "Sistemas Operativos II",
+   "seccion": "OO4",
+   "programas": [
+    "CCO",
+    "ICC"
+   ],
+   "bloques": [
+    {
+     "dia": "L",
+     "inicio": 1080,
+     "fin": 1139
+    },
+    {
+     "dia": "A",
+     "inicio": 1020,
+     "fin": 1139
+    },
+    {
+     "dia": "J",
+     "inicio": 1020,
+     "fin": 1139
+    }
+   ]
+  },
+  {
+   "nrc": "22235",
+   "clave": "CCOS 255",
+   "materia": "Fund. de Lenguaje de Programac",
+   "seccion": "OO2",
+   "programas": [
+    "CCO"
+   ],
+   "bloques": [
+    {
+     "dia": "L",
+     "inicio": 780,
+     "fin": 839
+    },
+    {
+     "dia": "M",
+     "inicio": 780,
+     "fin": 899
+    },
+    {
+     "dia": "V",
+     "inicio": 780,
+     "fin": 899
+    }
+   ]
+  },
+  {
+   "nrc": "22258",
+   "clave": "CCOS 255",
+   "materia": "Fund. de Lenguaje de Programac",
+   "seccion": "OO1",
+   "programas": [
+    "CCO"
+   ],
+   "bloques": [
+    {
+     "dia": "L",
+     "inicio": 600,
+     "fin": 659
+    },
+    {
+     "dia": "A",
+     "inicio": 540,
+     "fin": 659
+    },
+    {
+     "dia": "J",
+     "inicio": 540,
+     "fin": 659
+    }
+   ]
+  },
+  {
+   "nrc": "24471",
+   "clave": "CCOS 256",
+   "materia": "Programacion Distribuida",
+   "seccion": "OO3",
+   "programas": [
+    "CCO"
+   ],
+   "bloques": [
+    {
+     "dia": "L",
+     "inicio": 900,
+     "fin": 959
+    },
+    {
+     "dia": "M",
+     "inicio": 900,
+     "fin": 1019
+    },
+    {
+     "dia": "V",
+     "inicio": 900,
+     "fin": 1019
+    }
+   ]
+  },
+  {
+   "nrc": "24503",
+   "clave": "CCOS 256",
+   "materia": "Programacion Distribuida",
+   "seccion": "OO4",
+   "programas": [
+    "CCO"
+   ],
+   "bloques": [
+    {
+     "dia": "L",
+     "inicio": 720,
+     "fin": 779
+    },
+    {
+     "dia": "A",
+     "inicio": 660,
+     "fin": 779
+    },
+    {
+     "dia": "J",
+     "inicio": 660,
+     "fin": 779
+    }
+   ]
+  },
+  {
+   "nrc": "22158",
+   "clave": "CCOS 257",
+   "materia": "Computabilidad",
+   "seccion": "OO1",
+   "programas": [
+    "CCO"
+   ],
+   "bloques": [
+    {
+     "dia": "L",
+     "inicio": 840,
+     "fin": 899
+    },
+    {
+     "dia": "A",
+     "inicio": 780,
+     "fin": 899
+    },
+    {
+     "dia": "J",
+     "inicio": 780,
+     "fin": 899
+    }
+   ]
+  },
+  {
+   "nrc": "22182",
+   "clave": "CCOS 257",
+   "materia": "Computabilidad",
+   "seccion": "OO2",
+   "programas": [
+    "CCO"
+   ],
+   "bloques": [
+    {
+     "dia": "L",
+     "inicio": 660,
+     "fin": 719
+    },
+    {
+     "dia": "M",
+     "inicio": 660,
+     "fin": 779
+    },
+    {
+     "dia": "V",
+     "inicio": 660,
+     "fin": 779
+    }
+   ]
+  },
+  {
+   "nrc": "21969",
+   "clave": "CCOS 258",
+   "materia": "Inteligencia Artificial",
+   "seccion": "OO2",
+   "programas": [
+    "CCO"
+   ],
+   "bloques": [
+    {
+     "dia": "L",
+     "inicio": 840,
+     "fin": 899
+    },
+    {
+     "dia": "A",
+     "inicio": 780,
+     "fin": 899
+    },
+    {
+     "dia": "J",
+     "inicio": 780,
+     "fin": 899
+    }
+   ]
+  },
+  {
+   "nrc": "21993",
+   "clave": "CCOS 258",
+   "materia": "Inteligencia Artificial",
+   "seccion": "OO1",
+   "programas": [
+    "CCO"
+   ],
+   "bloques": [
+    {
+     "dia": "L",
+     "inicio": 420,
+     "fin": 479
+    },
+    {
+     "dia": "M",
+     "inicio": 420,
+     "fin": 539
+    },
+    {
+     "dia": "V",
+     "inicio": 420,
+     "fin": 539
+    }
+   ]
+  },
+  {
+   "nrc": "33200",
+   "clave": "CCOS 258",
+   "materia": "Inteligencia Artificial",
+   "seccion": "OO3",
+   "programas": [
+    "CCO"
+   ],
+   "bloques": [
+    {
+     "dia": "L",
+     "inicio": 720,
+     "fin": 779
+    },
+    {
+     "dia": "A",
+     "inicio": 660,
+     "fin": 779
+    },
+    {
+     "dia": "J",
+     "inicio": 660,
+     "fin": 779
+    }
+   ]
+  },
+  {
+   "nrc": "21869",
+   "clave": "CCOS 259",
+   "materia": "Arqu. Funcional de Computadora",
+   "seccion": "OO1",
+   "programas": [
+    "CCO"
+   ],
+   "bloques": [
+    {
+     "dia": "L",
+     "inicio": 780,
+     "fin": 839
+    },
+    {
+     "dia": "M",
+     "inicio": 780,
+     "fin": 899
+    },
+    {
+     "dia": "V",
+     "inicio": 780,
+     "fin": 899
+    }
+   ]
+  },
+  {
+   "nrc": "21899",
+   "clave": "CCOS 259",
+   "materia": "Arqu. Funcional de Computadora",
+   "seccion": "OO2",
+   "programas": [
+    "CCO"
+   ],
+   "bloques": [
+    {
+     "dia": "L",
+     "inicio": 780,
+     "fin": 839
+    },
+    {
+     "dia": "M",
+     "inicio": 780,
+     "fin": 899
+    },
+    {
+     "dia": "V",
+     "inicio": 780,
+     "fin": 899
+    }
+   ]
+  },
+  {
+   "nrc": "24732",
+   "clave": "CCOS 260",
+   "materia": "Redes de Computadoras",
+   "seccion": "OO1",
+   "programas": [
+    "CCO",
+    "ITI"
+   ],
+   "bloques": [
+    {
+     "dia": "L",
+     "inicio": 600,
+     "fin": 659
+    },
+    {
+     "dia": "A",
+     "inicio": 540,
+     "fin": 659
+    },
+    {
+     "dia": "J",
+     "inicio": 540,
+     "fin": 659
+    }
+   ]
+  },
+  {
+   "nrc": "24745",
+   "clave": "CCOS 260",
+   "materia": "Redes de Computadoras",
+   "seccion": "OO2",
+   "programas": [
+    "CCO",
+    "ITI"
+   ],
+   "bloques": [
+    {
+     "dia": "L",
+     "inicio": 480,
+     "fin": 539
+    },
+    {
+     "dia": "A",
+     "inicio": 420,
+     "fin": 539
+    },
+    {
+     "dia": "J",
+     "inicio": 420,
+     "fin": 539
+    }
+   ]
+  },
+  {
+   "nrc": "24779",
+   "clave": "CCOS 260",
+   "materia": "Redes de Computadoras",
+   "seccion": "OO3",
+   "programas": [
+    "CCO",
+    "ITI"
+   ],
+   "bloques": [
+    {
+     "dia": "L",
+     "inicio": 780,
+     "fin": 839
+    },
+    {
+     "dia": "M",
+     "inicio": 780,
+     "fin": 899
+    },
+    {
+     "dia": "V",
+     "inicio": 780,
+     "fin": 899
+    }
+   ]
+  },
+  {
+   "nrc": "24968",
+   "clave": "CCOS 261",
+   "materia": "Graficacion",
+   "seccion": "OO4",
+   "programas": [
+    "CCO",
+    "ICC"
+   ],
+   "bloques": [
+    {
+     "dia": "L",
+     "inicio": 900,
+     "fin": 959
+    },
+    {
+     "dia": "M",
+     "inicio": 900,
+     "fin": 1019
+    },
+    {
+     "dia": "V",
+     "inicio": 900,
+     "fin": 1019
+    }
+   ]
+  },
+  {
+   "nrc": "24991",
+   "clave": "CCOS 261",
+   "materia": "Graficacion",
+   "seccion": "OO3",
+   "programas": [
+    "CCO",
+    "ICC"
+   ],
+   "bloques": [
+    {
+     "dia": "L",
+     "inicio": 960,
+     "fin": 1019
+    },
+    {
+     "dia": "A",
+     "inicio": 900,
+     "fin": 1019
+    },
+    {
+     "dia": "J",
+     "inicio": 900,
+     "fin": 1019
+    }
+   ]
+  },
+  {
+   "nrc": "25012",
+   "clave": "CCOS 261",
+   "materia": "Graficacion",
+   "seccion": "OO2",
+   "programas": [
+    "CCO",
+    "ICC"
+   ],
+   "bloques": [
+    {
+     "dia": "L",
+     "inicio": 720,
+     "fin": 779
+    },
+    {
+     "dia": "A",
+     "inicio": 660,
+     "fin": 779
+    },
+    {
+     "dia": "J",
+     "inicio": 660,
+     "fin": 779
+    }
+   ]
+  },
+  {
+   "nrc": "25035",
+   "clave": "CCOS 261",
+   "materia": "Graficacion",
+   "seccion": "OO1",
+   "programas": [
+    "CCO",
+    "ICC"
+   ],
+   "bloques": [
+    {
+     "dia": "L",
+     "inicio": 780,
+     "fin": 839
+    },
+    {
+     "dia": "M",
+     "inicio": 780,
+     "fin": 899
+    },
+    {
+     "dia": "V",
+     "inicio": 780,
+     "fin": 899
+    }
+   ]
+  },
+  {
+   "nrc": "21921",
+   "clave": "CCOS 262",
+   "materia": "Bases de Datos",
+   "seccion": "OO1",
+   "programas": [
+    "CCO"
+   ],
+   "bloques": [
+    {
+     "dia": "L",
+     "inicio": 660,
+     "fin": 719
+    },
+    {
+     "dia": "M",
+     "inicio": 660,
+     "fin": 779
+    },
+    {
+     "dia": "V",
+     "inicio": 660,
+     "fin": 779
+    }
+   ]
+  },
+  {
+   "nrc": "24534",
+   "clave": "CCOS 263",
+   "materia": "Seguridad en Redes",
+   "seccion": "OO1",
+   "programas": [
+    "CCO"
+   ],
+   "bloques": [
+    {
+     "dia": "L",
+     "inicio": 960,
+     "fin": 1019
+    },
+    {
+     "dia": "A",
+     "inicio": 900,
+     "fin": 1019
+    },
+    {
+     "dia": "J",
+     "inicio": 900,
+     "fin": 1019
+    }
+   ]
+  },
+  {
+   "nrc": "24559",
+   "clave": "CCOS 263",
+   "materia": "Seguridad en Redes",
+   "seccion": "OO2",
+   "programas": [
+    "CCO"
+   ],
+   "bloques": [
+    {
+     "dia": "L",
+     "inicio": 1140,
+     "fin": 1199
+    },
+    {
+     "dia": "M",
+     "inicio": 1140,
+     "fin": 1259
+    },
+    {
+     "dia": "V",
+     "inicio": 1140,
+     "fin": 1259
+    }
+   ]
+  },
+  {
+   "nrc": "24814",
+   "clave": "CCOS 264",
+   "materia": "Recuperacion de la Informacion",
+   "seccion": "OO4",
+   "programas": [
+    "CCO",
+    "ICC"
+   ],
+   "bloques": [
+    {
+     "dia": "L",
+     "inicio": 1080,
+     "fin": 1139
+    },
+    {
+     "dia": "A",
+     "inicio": 1020,
+     "fin": 1139
+    },
+    {
+     "dia": "J",
+     "inicio": 1020,
+     "fin": 1139
+    }
+   ]
+  },
+  {
+   "nrc": "24848",
+   "clave": "CCOS 264",
+   "materia": "Recuperacion de la Informacion",
+   "seccion": "OO3",
+   "programas": [
+    "CCO",
+    "ICC"
+   ],
+   "bloques": [
+    {
+     "dia": "L",
+     "inicio": 840,
+     "fin": 899
+    },
+    {
+     "dia": "A",
+     "inicio": 780,
+     "fin": 899
+    },
+    {
+     "dia": "J",
+     "inicio": 780,
+     "fin": 899
+    }
+   ]
+  },
+  {
+   "nrc": "25679",
+   "clave": "CCOS 264",
+   "materia": "Recuperacion de la Informacion",
+   "seccion": "OO1",
+   "programas": [
+    "CCO",
+    "ICC"
+   ],
+   "bloques": [
+    {
+     "dia": "L",
+     "inicio": 960,
+     "fin": 1019
+    },
+    {
+     "dia": "A",
+     "inicio": 900,
+     "fin": 1019
+    },
+    {
+     "dia": "J",
+     "inicio": 900,
+     "fin": 1019
+    }
+   ]
+  },
+  {
+   "nrc": "25694",
+   "clave": "CCOS 264",
+   "materia": "Recuperacion de la Informacion",
+   "seccion": "OO2",
+   "programas": [
+    "CCO",
+    "ICC"
+   ],
+   "bloques": [
+    {
+     "dia": "L",
+     "inicio": 900,
+     "fin": 959
+    },
+    {
+     "dia": "M",
+     "inicio": 900,
+     "fin": 1019
+    },
+    {
+     "dia": "V",
+     "inicio": 900,
+     "fin": 1019
+    }
+   ]
+  },
+  {
+   "nrc": "21973",
+   "clave": "CCOS 600",
+   "materia": "Web Semantica",
+   "seccion": "OO1",
+   "programas": [
+    "CCO",
+    "ICC"
+   ],
+   "bloques": [
+    {
+     "dia": "L",
+     "inicio": 540,
+     "fin": 599
+    },
+    {
+     "dia": "M",
+     "inicio": 540,
+     "fin": 659
+    },
+    {
+     "dia": "V",
+     "inicio": 540,
+     "fin": 659
+    }
+   ]
+  },
+  {
+   "nrc": "24837",
+   "clave": "CCOS 601",
+   "materia": "Ingenieria de Software Avanzad",
+   "seccion": "OO1",
+   "programas": [
+    "CCO",
+    "ICC"
+   ],
+   "bloques": [
+    {
+     "dia": "L",
+     "inicio": 960,
+     "fin": 1019
+    },
+    {
+     "dia": "A",
+     "inicio": 900,
+     "fin": 1019
+    },
+    {
+     "dia": "J",
+     "inicio": 900,
+     "fin": 1019
+    }
+   ]
+  },
+  {
+   "nrc": "21949",
+   "clave": "CCOS 602",
+   "materia": "Bases de Datos Avanzadas",
+   "seccion": "OO1",
+   "programas": [
+    "CCO"
+   ],
+   "bloques": [
+    {
+     "dia": "L",
+     "inicio": 600,
+     "fin": 659
+    },
+    {
+     "dia": "A",
+     "inicio": 540,
+     "fin": 659
+    },
+    {
+     "dia": "J",
+     "inicio": 540,
+     "fin": 659
+    }
+   ]
+  },
+  {
+   "nrc": "24519",
+   "clave": "CCOS 603",
+   "materia": "Redes Avanzadas",
+   "seccion": "OO1",
+   "programas": [
+    "CCO"
+   ],
+   "bloques": [
+    {
+     "dia": "L",
+     "inicio": 1020,
+     "fin": 1079
+    },
+    {
+     "dia": "M",
+     "inicio": 1020,
+     "fin": 1139
+    },
+    {
+     "dia": "V",
+     "inicio": 1020,
+     "fin": 1139
+    }
+   ]
+  },
+  {
+   "nrc": "25304",
+   "clave": "CCOS 607",
+   "materia": "Interaccion Humano Computadora",
+   "seccion": "OO1",
+   "programas": [
+    "CCO",
+    "ICC"
+   ],
+   "bloques": [
+    {
+     "dia": "L",
+     "inicio": 540,
+     "fin": 599
+    },
+    {
+     "dia": "M",
+     "inicio": 540,
+     "fin": 659
+    },
+    {
+     "dia": "V",
+     "inicio": 540,
+     "fin": 659
+    }
+   ]
+  },
+  {
+   "nrc": "25331",
+   "clave": "CCOS 607",
+   "materia": "Interaccion Humano Computadora",
+   "seccion": "OO2",
+   "programas": [
+    "CCO",
+    "ICC"
+   ],
+   "bloques": [
+    {
+     "dia": "L",
+     "inicio": 720,
+     "fin": 779
+    },
+    {
+     "dia": "A",
+     "inicio": 660,
+     "fin": 779
+    },
+    {
+     "dia": "J",
+     "inicio": 660,
+     "fin": 779
+    }
+   ]
+  },
+  {
+   "nrc": "22012",
+   "clave": "CCOS 608",
+   "materia": "Proces.Digital de Imagenes",
+   "seccion": "OO3",
+   "programas": [
+    "CCO",
+    "ICC"
+   ],
+   "bloques": [
+    {
+     "dia": "L",
+     "inicio": 1080,
+     "fin": 1139
+    },
+    {
+     "dia": "A",
+     "inicio": 1020,
+     "fin": 1139
+    },
+    {
+     "dia": "J",
+     "inicio": 1020,
+     "fin": 1139
+    }
+   ]
+  },
+  {
+   "nrc": "25636",
+   "clave": "CCOS 608",
+   "materia": "Proces.Digital de Imagenes",
+   "seccion": "OO2",
+   "programas": [
+    "CCO",
+    "ICC"
+   ],
+   "bloques": [
+    {
+     "dia": "L",
+     "inicio": 660,
+     "fin": 719
+    },
+    {
+     "dia": "M",
+     "inicio": 660,
+     "fin": 779
+    },
+    {
+     "dia": "V",
+     "inicio": 660,
+     "fin": 779
+    }
+   ]
+  },
+  {
+   "nrc": "25646",
+   "clave": "CCOS 608",
+   "materia": "Proces.Digital de Imagenes",
+   "seccion": "OO4",
+   "programas": [
+    "CCO",
+    "ICC"
+   ],
+   "bloques": [
+    {
+     "dia": "L",
+     "inicio": 480,
+     "fin": 539
+    },
+    {
+     "dia": "A",
+     "inicio": 420,
+     "fin": 539
+    },
+    {
+     "dia": "J",
+     "inicio": 420,
+     "fin": 539
+    }
+   ]
+  },
+  {
+   "nrc": "24694",
+   "clave": "CCOS 609",
+   "materia": "Animacion por Computadora",
+   "seccion": "OO2",
+   "programas": [
+    "CCO",
+    "ICC"
+   ],
+   "bloques": [
+    {
+     "dia": "L",
+     "inicio": 660,
+     "fin": 719
+    },
+    {
+     "dia": "M",
+     "inicio": 660,
+     "fin": 779
+    },
+    {
+     "dia": "V",
+     "inicio": 660,
+     "fin": 779
+    }
+   ]
+  },
+  {
+   "nrc": "24705",
+   "clave": "CCOS 609",
+   "materia": "Animacion por Computadora",
+   "seccion": "OO3",
+   "programas": [
+    "CCO",
+    "ICC"
+   ],
+   "bloques": [
+    {
+     "dia": "L",
+     "inicio": 960,
+     "fin": 1019
+    },
+    {
+     "dia": "A",
+     "inicio": 900,
+     "fin": 1019
+    },
+    {
+     "dia": "J",
+     "inicio": 900,
+     "fin": 1019
+    }
+   ]
+  },
+  {
+   "nrc": "24455",
+   "clave": "CCOS 615",
+   "materia": "Programacion de Videojuegos",
+   "seccion": "OO1",
+   "programas": [
+    "CCO"
+   ],
+   "bloques": [
+    {
+     "dia": "L",
+     "inicio": 660,
+     "fin": 719
+    },
+    {
+     "dia": "M",
+     "inicio": 660,
+     "fin": 779
+    },
+    {
+     "dia": "V",
+     "inicio": 660,
+     "fin": 779
+    }
+   ]
+  },
+  {
+   "nrc": "24731",
+   "clave": "CCOS 700",
+   "materia": "Aplicaciones Web",
+   "seccion": "OO1",
+   "programas": [
+    "CCO",
+    "ICC"
+   ],
+   "bloques": [
+    {
+     "dia": "L",
+     "inicio": 540,
+     "fin": 599
+    },
+    {
+     "dia": "M",
+     "inicio": 540,
+     "fin": 659
+    },
+    {
+     "dia": "V",
+     "inicio": 540,
+     "fin": 659
+    }
+   ]
+  },
+  {
+   "nrc": "24750",
+   "clave": "CCOS 700",
+   "materia": "Aplicaciones Web",
+   "seccion": "OO3",
+   "programas": [
+    "CCO",
+    "ICC"
+   ],
+   "bloques": [
+    {
+     "dia": "L",
+     "inicio": 1020,
+     "fin": 1079
+    },
+    {
+     "dia": "M",
+     "inicio": 1020,
+     "fin": 1139
+    },
+    {
+     "dia": "V",
+     "inicio": 1020,
+     "fin": 1139
+    }
+   ]
+  },
+  {
+   "nrc": "20226",
+   "clave": "FGUS 006",
+   "materia": "Lengua Extranjera III",
+   "seccion": "101",
+   "programas": [
+    "CCO",
+    "ICC",
+    "ITI"
+   ],
+   "bloques": [
+    {
+     "dia": "M",
+     "inicio": 780,
+     "fin": 899
+    },
+    {
+     "dia": "V",
+     "inicio": 780,
+     "fin": 899
+    }
+   ]
+  },
+  {
+   "nrc": "20227",
+   "clave": "FGUS 006",
+   "materia": "Lengua Extranjera III",
+   "seccion": "102",
+   "programas": [
+    "CCO",
+    "ICC",
+    "ITI"
+   ],
+   "bloques": [
+    {
+     "dia": "A",
+     "inicio": 900,
+     "fin": 1019
+    },
+    {
+     "dia": "J",
+     "inicio": 900,
+     "fin": 1019
+    }
+   ]
+  },
+  {
+   "nrc": "20228",
+   "clave": "FGUS 006",
+   "materia": "Lengua Extranjera III",
+   "seccion": "103",
+   "programas": [
+    "CCO",
+    "ICC",
+    "ITI"
+   ],
+   "bloques": [
+    {
+     "dia": "M",
+     "inicio": 660,
+     "fin": 779
+    },
+    {
+     "dia": "V",
+     "inicio": 660,
+     "fin": 779
+    }
+   ]
+  },
+  {
+   "nrc": "20229",
+   "clave": "FGUS 006",
+   "materia": "Lengua Extranjera III",
+   "seccion": "104",
+   "programas": [
+    "CCO",
+    "ICC",
+    "ITI"
+   ],
+   "bloques": [
+    {
+     "dia": "A",
+     "inicio": 780,
+     "fin": 899
+    },
+    {
+     "dia": "J",
+     "inicio": 780,
+     "fin": 899
+    }
+   ]
+  },
+  {
+   "nrc": "20231",
+   "clave": "FGUS 007",
+   "materia": "Lengua Extranjera IV",
+   "seccion": "101",
+   "programas": [
+    "CCO",
+    "ICC",
+    "ITI"
+   ],
+   "bloques": [
+    {
+     "dia": "M",
+     "inicio": 540,
+     "fin": 659
+    },
+    {
+     "dia": "V",
+     "inicio": 540,
+     "fin": 659
+    }
+   ]
+  },
+  {
+   "nrc": "20232",
+   "clave": "FGUS 007",
+   "materia": "Lengua Extranjera IV",
+   "seccion": "102",
+   "programas": [
+    "CCO",
+    "ICC",
+    "ITI"
+   ],
+   "bloques": [
+    {
+     "dia": "M",
+     "inicio": 420,
+     "fin": 539
+    },
+    {
+     "dia": "V",
+     "inicio": 420,
+     "fin": 539
+    }
+   ]
+  },
+  {
+   "nrc": "20233",
+   "clave": "FGUS 007",
+   "materia": "Lengua Extranjera IV",
+   "seccion": "103",
+   "programas": [
+    "CCO",
+    "ICC",
+    "ITI"
+   ],
+   "bloques": [
+    {
+     "dia": "M",
+     "inicio": 660,
+     "fin": 779
+    },
+    {
+     "dia": "V",
+     "inicio": 660,
+     "fin": 779
+    }
+   ]
+  },
+  {
+   "nrc": "20234",
+   "clave": "FGUS 007",
+   "materia": "Lengua Extranjera IV",
+   "seccion": "104",
+   "programas": [
+    "CCO",
+    "ICC",
+    "ITI"
+   ],
+   "bloques": [
+    {
+     "dia": "A",
+     "inicio": 900,
+     "fin": 1019
+    },
+    {
+     "dia": "J",
+     "inicio": 900,
+     "fin": 1019
+    }
+   ]
+  },
+  {
+   "nrc": "20235",
+   "clave": "FGUS 007",
+   "materia": "Lengua Extranjera IV",
+   "seccion": "105",
+   "programas": [
+    "CCO",
+    "ICC",
+    "ITI"
+   ],
+   "bloques": [
+    {
+     "dia": "A",
+     "inicio": 780,
+     "fin": 899
+    },
+    {
+     "dia": "J",
+     "inicio": 780,
+     "fin": 899
+    }
+   ]
+  },
+  {
+   "nrc": "20236",
+   "clave": "FGUS 007",
+   "materia": "Lengua Extranjera IV",
+   "seccion": "106",
+   "programas": [
+    "CCO",
+    "ICC",
+    "ITI"
+   ],
+   "bloques": [
+    {
+     "dia": "M",
+     "inicio": 900,
+     "fin": 1019
+    },
+    {
+     "dia": "V",
+     "inicio": 900,
+     "fin": 1019
+    }
+   ]
+  },
+  {
+   "nrc": "20237",
+   "clave": "FGUS 007",
+   "materia": "Lengua Extranjera IV",
+   "seccion": "107",
+   "programas": [
+    "CCO",
+    "ICC",
+    "ITI"
+   ],
+   "bloques": [
+    {
+     "dia": "A",
+     "inicio": 420,
+     "fin": 539
+    },
+    {
+     "dia": "J",
+     "inicio": 420,
+     "fin": 539
+    }
+   ]
+  },
+  {
+   "nrc": "40414",
+   "clave": "FGUS 810",
+   "materia": "Lengua Extranjera Frances I",
+   "seccion": "114",
+   "programas": [
+    "CCO"
+   ],
+   "bloques": [
+    {
+     "dia": "L",
+     "inicio": 660,
+     "fin": 779
+    },
+    {
+     "dia": "M",
+     "inicio": 660,
+     "fin": 779
+    }
+   ]
+  },
+  {
+   "nrc": "43051",
+   "clave": "FGUS 824",
+   "materia": "Lengua Extranjera Ingles V",
+   "seccion": "102",
+   "programas": [
+    "CCO"
+   ],
+   "bloques": [
+    {
+     "dia": "L",
+     "inicio": 840,
+     "fin": 959
+    },
+    {
+     "dia": "M",
+     "inicio": 840,
+     "fin": 959
+    }
+   ]
+  },
+  {
+   "nrc": "24543",
+   "clave": "ICCS 004",
+   "materia": "Fisica II",
+   "seccion": "OO3",
+   "programas": [
+    "ICC"
+   ],
+   "bloques": [
+    {
+     "dia": "L",
+     "inicio": 900,
+     "fin": 959
+    },
+    {
+     "dia": "M",
+     "inicio": 900,
+     "fin": 1019
+    },
+    {
+     "dia": "V",
+     "inicio": 900,
+     "fin": 1019
+    }
+   ]
+  },
+  {
+   "nrc": "25576",
+   "clave": "ICCS 005",
+   "materia": "Matematicas Discretas",
+   "seccion": "OO5",
+   "programas": [
+    "ICC"
+   ],
+   "bloques": [
+    {
+     "dia": "L",
+     "inicio": 840,
+     "fin": 899
+    },
+    {
+     "dia": "A",
+     "inicio": 780,
+     "fin": 899
+    },
+    {
+     "dia": "J",
+     "inicio": 780,
+     "fin": 899
+    }
+   ]
+  },
+  {
+   "nrc": "25051",
+   "clave": "ICCS 006",
+   "materia": "Ecuaciones Diferenciales",
+   "seccion": "OO2",
+   "programas": [
+    "ICC"
+   ],
+   "bloques": [
+    {
+     "dia": "L",
+     "inicio": 780,
+     "fin": 839
+    },
+    {
+     "dia": "M",
+     "inicio": 780,
+     "fin": 899
+    },
+    {
+     "dia": "V",
+     "inicio": 780,
+     "fin": 899
+    }
+   ]
+  },
+  {
+   "nrc": "25068",
+   "clave": "ICCS 006",
+   "materia": "Ecuaciones Diferenciales",
+   "seccion": "OO3",
+   "programas": [
+    "ICC"
+   ],
+   "bloques": [
+    {
+     "dia": "L",
+     "inicio": 720,
+     "fin": 779
+    },
+    {
+     "dia": "A",
+     "inicio": 660,
+     "fin": 779
+    },
+    {
+     "dia": "J",
+     "inicio": 660,
+     "fin": 779
+    }
+   ]
+  },
+  {
+   "nrc": "25092",
+   "clave": "ICCS 006",
+   "materia": "Ecuaciones Diferenciales",
+   "seccion": "OO4",
+   "programas": [
+    "ICC"
+   ],
+   "bloques": [
+    {
+     "dia": "L",
+     "inicio": 540,
+     "fin": 599
+    },
+    {
+     "dia": "M",
+     "inicio": 540,
+     "fin": 659
+    },
+    {
+     "dia": "V",
+     "inicio": 540,
+     "fin": 659
+    }
+   ]
+  },
+  {
+   "nrc": "22344",
+   "clave": "ICCS 007",
+   "materia": "Circuitos Electricos",
+   "seccion": "OO1",
+   "programas": [
+    "ICC"
+   ],
+   "bloques": [
+    {
+     "dia": "L",
+     "inicio": 420,
+     "fin": 479
+    },
+    {
+     "dia": "M",
+     "inicio": 420,
+     "fin": 539
+    },
+    {
+     "dia": "V",
+     "inicio": 420,
+     "fin": 539
+    }
+   ]
+  },
+  {
+   "nrc": "22422",
+   "clave": "ICCS 007",
+   "materia": "Circuitos Electricos",
+   "seccion": "OO3",
+   "programas": [
+    "ICC"
+   ],
+   "bloques": [
+    {
+     "dia": "L",
+     "inicio": 600,
+     "fin": 659
+    },
+    {
+     "dia": "A",
+     "inicio": 540,
+     "fin": 659
+    },
+    {
+     "dia": "J",
+     "inicio": 540,
+     "fin": 659
+    }
+   ]
+  },
+  {
+   "nrc": "24350",
+   "clave": "ICCS 007",
+   "materia": "Circuitos Electricos",
+   "seccion": "OO6",
+   "programas": [
+    "ICC"
+   ],
+   "bloques": [
+    {
+     "dia": "L",
+     "inicio": 1020,
+     "fin": 1079
+    },
+    {
+     "dia": "M",
+     "inicio": 1020,
+     "fin": 1139
+    },
+    {
+     "dia": "V",
+     "inicio": 1020,
+     "fin": 1139
+    }
+   ]
+  },
+  {
+   "nrc": "24393",
+   "clave": "ICCS 007",
+   "materia": "Circuitos Electricos",
+   "seccion": "OO4",
+   "programas": [
+    "ICC"
+   ],
+   "bloques": [
+    {
+     "dia": "L",
+     "inicio": 960,
+     "fin": 1019
+    },
+    {
+     "dia": "A",
+     "inicio": 900,
+     "fin": 1019
+    },
+    {
+     "dia": "J",
+     "inicio": 900,
+     "fin": 1019
+    }
+   ]
+  },
+  {
+   "nrc": "24426",
+   "clave": "ICCS 250",
+   "materia": "Circuitos Electronicos",
+   "seccion": "OO2",
+   "programas": [
+    "ICC"
+   ],
+   "bloques": [
+    {
+     "dia": "L",
+     "inicio": 900,
+     "fin": 959
+    },
+    {
+     "dia": "M",
+     "inicio": 900,
+     "fin": 1019
+    },
+    {
+     "dia": "V",
+     "inicio": 900,
+     "fin": 1019
+    }
+   ]
+  },
+  {
+   "nrc": "24456",
+   "clave": "ICCS 250",
+   "materia": "Circuitos Electronicos",
+   "seccion": "OO3",
+   "programas": [
+    "ICC"
+   ],
+   "bloques": [
+    {
+     "dia": "L",
+     "inicio": 540,
+     "fin": 599
+    },
+    {
+     "dia": "M",
+     "inicio": 540,
+     "fin": 659
+    },
+    {
+     "dia": "V",
+     "inicio": 540,
+     "fin": 659
+    }
+   ]
+  },
+  {
+   "nrc": "24482",
+   "clave": "ICCS 250",
+   "materia": "Circuitos Electronicos",
+   "seccion": "OO4",
+   "programas": [
+    "ICC"
+   ],
+   "bloques": [
+    {
+     "dia": "L",
+     "inicio": 660,
+     "fin": 719
+    },
+    {
+     "dia": "M",
+     "inicio": 660,
+     "fin": 779
+    },
+    {
+     "dia": "V",
+     "inicio": 660,
+     "fin": 779
+    }
+   ]
+  },
+  {
+   "nrc": "24511",
+   "clave": "ICCS 250",
+   "materia": "Circuitos Electronicos",
+   "seccion": "OO5",
+   "programas": [
+    "ICC"
+   ],
+   "bloques": [
+    {
+     "dia": "L",
+     "inicio": 1080,
+     "fin": 1139
+    },
+    {
+     "dia": "A",
+     "inicio": 1020,
+     "fin": 1139
+    },
+    {
+     "dia": "J",
+     "inicio": 1020,
+     "fin": 1139
+    }
+   ]
+  },
+  {
+   "nrc": "33637",
+   "clave": "ICCS 250",
+   "materia": "Circuitos Electronicos",
+   "seccion": "OO7",
+   "programas": [
+    "ICC"
+   ],
+   "bloques": [
+    {
+     "dia": "L",
+     "inicio": 540,
+     "fin": 599
+    },
+    {
+     "dia": "M",
+     "inicio": 540,
+     "fin": 659
+    },
+    {
+     "dia": "V",
+     "inicio": 540,
+     "fin": 659
+    }
+   ]
+  },
+  {
+   "nrc": "40235",
+   "clave": "ICCS 250",
+   "materia": "Circuitos Electronicos",
+   "seccion": "OO1",
+   "programas": [
+    "ICC"
+   ],
+   "bloques": [
+    {
+     "dia": "L",
+     "inicio": 480,
+     "fin": 539
+    },
+    {
+     "dia": "A",
+     "inicio": 420,
+     "fin": 539
+    },
+    {
+     "dia": "J",
+     "inicio": 420,
+     "fin": 539
+    }
+   ]
+  },
+  {
+   "nrc": "25729",
+   "clave": "ICCS 251",
+   "materia": "Progra. Concurrente y Paralela",
+   "seccion": "OO5",
+   "programas": [
+    "ICC"
+   ],
+   "bloques": [
+    {
+     "dia": "L",
+     "inicio": 780,
+     "fin": 839
+    },
+    {
+     "dia": "M",
+     "inicio": 780,
+     "fin": 899
+    },
+    {
+     "dia": "V",
+     "inicio": 780,
+     "fin": 899
+    }
+   ]
+  },
+  {
+   "nrc": "25741",
+   "clave": "ICCS 251",
+   "materia": "Progra. Concurrente y Paralela",
+   "seccion": "OO1",
+   "programas": [
+    "ICC"
+   ],
+   "bloques": [
+    {
+     "dia": "L",
+     "inicio": 660,
+     "fin": 719
+    },
+    {
+     "dia": "M",
+     "inicio": 660,
+     "fin": 779
+    },
+    {
+     "dia": "V",
+     "inicio": 660,
+     "fin": 779
+    }
+   ]
+  },
+  {
+   "nrc": "25756",
+   "clave": "ICCS 252",
+   "materia": "Programacion Distribuida Aplic",
+   "seccion": "OO1",
+   "programas": [
+    "ICC"
+   ],
+   "bloques": [
+    {
+     "dia": "L",
+     "inicio": 540,
+     "fin": 599
+    },
+    {
+     "dia": "M",
+     "inicio": 540,
+     "fin": 659
+    },
+    {
+     "dia": "V",
+     "inicio": 540,
+     "fin": 659
+    }
+   ]
+  },
+  {
+   "nrc": "32991",
+   "clave": "ICCS 252",
+   "materia": "Programacion Distribuida Aplic",
+   "seccion": "O11",
+   "programas": [
+    "ICC"
+   ],
+   "bloques": [
+    {
+     "dia": "L",
+     "inicio": 720,
+     "fin": 779
+    },
+    {
+     "dia": "A",
+     "inicio": 660,
+     "fin": 779
+    },
+    {
+     "dia": "J",
+     "inicio": 660,
+     "fin": 779
+    }
+   ]
+  },
+  {
+   "nrc": "24736",
+   "clave": "ICCS 253",
+   "materia": "Diseno Digital",
+   "seccion": "OO1",
+   "programas": [
+    "ICC"
+   ],
+   "bloques": [
+    {
+     "dia": "L",
+     "inicio": 480,
+     "fin": 539
+    },
+    {
+     "dia": "A",
+     "inicio": 420,
+     "fin": 539
+    },
+    {
+     "dia": "J",
+     "inicio": 420,
+     "fin": 539
+    }
+   ]
+  },
+  {
+   "nrc": "24770",
+   "clave": "ICCS 253",
+   "materia": "Diseno Digital",
+   "seccion": "OO2",
+   "programas": [
+    "ICC"
+   ],
+   "bloques": [
+    {
+     "dia": "L",
+     "inicio": 960,
+     "fin": 1019
+    },
+    {
+     "dia": "A",
+     "inicio": 900,
+     "fin": 1019
+    },
+    {
+     "dia": "J",
+     "inicio": 900,
+     "fin": 1019
+    }
+   ]
+  },
+  {
+   "nrc": "24821",
+   "clave": "ICCS 253",
+   "materia": "Diseno Digital",
+   "seccion": "OO3",
+   "programas": [
+    "ICC"
+   ],
+   "bloques": [
+    {
+     "dia": "L",
+     "inicio": 600,
+     "fin": 659
+    },
+    {
+     "dia": "A",
+     "inicio": 540,
+     "fin": 659
+    },
+    {
+     "dia": "J",
+     "inicio": 540,
+     "fin": 659
+    }
+   ]
+  },
+  {
+   "nrc": "24865",
+   "clave": "ICCS 253",
+   "materia": "Diseno Digital",
+   "seccion": "OO4",
+   "programas": [
+    "ICC"
+   ],
+   "bloques": [
+    {
+     "dia": "L",
+     "inicio": 480,
+     "fin": 539
+    },
+    {
+     "dia": "A",
+     "inicio": 420,
+     "fin": 539
+    },
+    {
+     "dia": "J",
+     "inicio": 420,
+     "fin": 539
+    }
+   ]
+  },
+  {
+   "nrc": "24904",
+   "clave": "ICCS 253",
+   "materia": "Diseno Digital",
+   "seccion": "OO5",
+   "programas": [
+    "ICC"
+   ],
+   "bloques": [
+    {
+     "dia": "L",
+     "inicio": 780,
+     "fin": 839
+    },
+    {
+     "dia": "M",
+     "inicio": 780,
+     "fin": 899
+    },
+    {
+     "dia": "V",
+     "inicio": 780,
+     "fin": 899
+    }
+   ]
+  },
+  {
+   "nrc": "24659",
+   "clave": "ICCS 254",
+   "materia": "Teoria de Control",
+   "seccion": "OO5",
+   "programas": [
+    "ICC"
+   ],
+   "bloques": [
+    {
+     "dia": "L",
+     "inicio": 780,
+     "fin": 839
+    },
+    {
+     "dia": "M",
+     "inicio": 780,
+     "fin": 899
+    },
+    {
+     "dia": "V",
+     "inicio": 780,
+     "fin": 899
+    }
+   ]
+  },
+  {
+   "nrc": "24709",
+   "clave": "ICCS 254",
+   "materia": "Teoria de Control",
+   "seccion": "OO4",
+   "programas": [
+    "ICC"
+   ],
+   "bloques": [
+    {
+     "dia": "L",
+     "inicio": 540,
+     "fin": 599
+    },
+    {
+     "dia": "M",
+     "inicio": 540,
+     "fin": 659
+    },
+    {
+     "dia": "V",
+     "inicio": 540,
+     "fin": 659
+    }
+   ]
+  },
+  {
+   "nrc": "24723",
+   "clave": "ICCS 254",
+   "materia": "Teoria de Control",
+   "seccion": "OO3",
+   "programas": [
+    "ICC"
+   ],
+   "bloques": [
+    {
+     "dia": "L",
+     "inicio": 1080,
+     "fin": 1139
+    },
+    {
+     "dia": "A",
+     "inicio": 1020,
+     "fin": 1139
+    },
+    {
+     "dia": "J",
+     "inicio": 1020,
+     "fin": 1139
+    }
+   ]
+  },
+  {
+   "nrc": "24769",
+   "clave": "ICCS 255",
+   "materia": "Tec.de Inteligencia Artificial",
+   "seccion": "OO7",
+   "programas": [
+    "ICC"
+   ],
+   "bloques": [
+    {
+     "dia": "L",
+     "inicio": 900,
+     "fin": 959
+    },
+    {
+     "dia": "M",
+     "inicio": 900,
+     "fin": 1019
+    },
+    {
+     "dia": "V",
+     "inicio": 900,
+     "fin": 1019
+    }
+   ]
+  },
+  {
+   "nrc": "24824",
+   "clave": "ICCS 255",
+   "materia": "Tec.de Inteligencia Artificial",
+   "seccion": "OO4",
+   "programas": [
+    "ICC"
+   ],
+   "bloques": [
+    {
+     "dia": "L",
+     "inicio": 780,
+     "fin": 839
+    },
+    {
+     "dia": "M",
+     "inicio": 780,
+     "fin": 899
+    },
+    {
+     "dia": "V",
+     "inicio": 780,
+     "fin": 899
+    }
+   ]
+  },
+  {
+   "nrc": "24859",
+   "clave": "ICCS 255",
+   "materia": "Tec.de Inteligencia Artificial",
+   "seccion": "OO2",
+   "programas": [
+    "ICC"
+   ],
+   "bloques": [
+    {
+     "dia": "L",
+     "inicio": 720,
+     "fin": 779
+    },
+    {
+     "dia": "A",
+     "inicio": 660,
+     "fin": 779
+    },
+    {
+     "dia": "J",
+     "inicio": 660,
+     "fin": 779
+    }
+   ]
+  },
+  {
+   "nrc": "25723",
+   "clave": "ICCS 255",
+   "materia": "Tec.de Inteligencia Artificial",
+   "seccion": "OO1",
+   "programas": [
+    "ICC"
+   ],
+   "bloques": [
+    {
+     "dia": "L",
+     "inicio": 420,
+     "fin": 479
+    },
+    {
+     "dia": "M",
+     "inicio": 420,
+     "fin": 539
+    },
+    {
+     "dia": "V",
+     "inicio": 420,
+     "fin": 539
+    }
+   ]
+  },
+  {
+   "nrc": "22131",
+   "clave": "ICCS 256",
+   "materia": "Bases de Datos para Ingenieria",
+   "seccion": "OO1",
+   "programas": [
+    "ICC"
+   ],
+   "bloques": [
+    {
+     "dia": "L",
+     "inicio": 780,
+     "fin": 839
+    },
+    {
+     "dia": "M",
+     "inicio": 780,
+     "fin": 899
+    },
+    {
+     "dia": "V",
+     "inicio": 780,
+     "fin": 899
+    }
+   ]
+  },
+  {
+   "nrc": "22180",
+   "clave": "ICCS 256",
+   "materia": "Bases de Datos para Ingenieria",
+   "seccion": "OO3",
+   "programas": [
+    "ICC"
+   ],
+   "bloques": [
+    {
+     "dia": "L",
+     "inicio": 1080,
+     "fin": 1139
+    },
+    {
+     "dia": "A",
+     "inicio": 1020,
+     "fin": 1139
+    },
+    {
+     "dia": "J",
+     "inicio": 1020,
+     "fin": 1139
+    }
+   ]
+  },
+  {
+   "nrc": "22272",
+   "clave": "ICCS 256",
+   "materia": "Bases de Datos para Ingenieria",
+   "seccion": "OO5",
+   "programas": [
+    "ICC"
+   ],
+   "bloques": [
+    {
+     "dia": "L",
+     "inicio": 900,
+     "fin": 959
+    },
+    {
+     "dia": "M",
+     "inicio": 900,
+     "fin": 1019
+    },
+    {
+     "dia": "V",
+     "inicio": 900,
+     "fin": 1019
+    }
+   ]
+  },
+  {
+   "nrc": "25387",
+   "clave": "ICCS 257",
+   "materia": "Mineria de Datos",
+   "seccion": "OO2",
+   "programas": [
+    "CCO",
+    "ICC"
+   ],
+   "bloques": [
+    {
+     "dia": "L",
+     "inicio": 600,
+     "fin": 659
+    },
+    {
+     "dia": "A",
+     "inicio": 540,
+     "fin": 659
+    },
+    {
+     "dia": "J",
+     "inicio": 540,
+     "fin": 659
+    }
+   ]
+  },
+  {
+   "nrc": "25421",
+   "clave": "ICCS 257",
+   "materia": "Mineria de Datos",
+   "seccion": "OO3",
+   "programas": [
+    "CCO",
+    "ICC"
+   ],
+   "bloques": [
+    {
+     "dia": "L",
+     "inicio": 1080,
+     "fin": 1139
+    },
+    {
+     "dia": "A",
+     "inicio": 1020,
+     "fin": 1139
+    },
+    {
+     "dia": "J",
+     "inicio": 1020,
+     "fin": 1139
+    }
+   ]
+  },
+  {
+   "nrc": "25467",
+   "clave": "ICCS 257",
+   "materia": "Mineria de Datos",
+   "seccion": "OO5",
+   "programas": [
+    "CCO",
+    "ICC"
+   ],
+   "bloques": [
+    {
+     "dia": "L",
+     "inicio": 420,
+     "fin": 479
+    },
+    {
+     "dia": "M",
+     "inicio": 420,
+     "fin": 539
+    },
+    {
+     "dia": "V",
+     "inicio": 420,
+     "fin": 539
+    }
+   ]
+  },
+  {
+   "nrc": "25482",
+   "clave": "ICCS 257",
+   "materia": "Mineria de Datos",
+   "seccion": "OO6",
+   "programas": [
+    "CCO",
+    "ICC"
+   ],
+   "bloques": [
+    {
+     "dia": "L",
+     "inicio": 600,
+     "fin": 659
+    },
+    {
+     "dia": "A",
+     "inicio": 540,
+     "fin": 659
+    },
+    {
+     "dia": "J",
+     "inicio": 540,
+     "fin": 659
+    }
+   ]
+  },
+  {
+   "nrc": "25501",
+   "clave": "ICCS 257",
+   "materia": "Mineria de Datos",
+   "seccion": "OO7",
+   "programas": [
+    "CCO",
+    "ICC"
+   ],
+   "bloques": [
+    {
+     "dia": "L",
+     "inicio": 480,
+     "fin": 539
+    },
+    {
+     "dia": "A",
+     "inicio": 420,
+     "fin": 539
+    },
+    {
+     "dia": "J",
+     "inicio": 420,
+     "fin": 539
+    }
+   ]
+  },
+  {
+   "nrc": "24575",
+   "clave": "ICCS 258",
+   "materia": "Desarrollo de Aplicaciones Web",
+   "seccion": "OO1",
+   "programas": [
+    "ICC"
+   ],
+   "bloques": [
+    {
+     "dia": "L",
+     "inicio": 420,
+     "fin": 479
+    },
+    {
+     "dia": "M",
+     "inicio": 420,
+     "fin": 539
+    },
+    {
+     "dia": "V",
+     "inicio": 420,
+     "fin": 539
+    }
+   ]
+  },
+  {
+   "nrc": "24604",
+   "clave": "ICCS 258",
+   "materia": "Desarrollo de Aplicaciones Web",
+   "seccion": "OO2",
+   "programas": [
+    "ICC"
+   ],
+   "bloques": [
+    {
+     "dia": "L",
+     "inicio": 1020,
+     "fin": 1079
+    },
+    {
+     "dia": "M",
+     "inicio": 1020,
+     "fin": 1139
+    },
+    {
+     "dia": "V",
+     "inicio": 1020,
+     "fin": 1139
+    }
+   ]
+  },
+  {
+   "nrc": "24701",
+   "clave": "ICCS 258",
+   "materia": "Desarrollo de Aplicaciones Web",
+   "seccion": "OO5",
+   "programas": [
+    "ICC"
+   ],
+   "bloques": [
+    {
+     "dia": "L",
+     "inicio": 600,
+     "fin": 659
+    },
+    {
+     "dia": "A",
+     "inicio": 540,
+     "fin": 659
+    },
+    {
+     "dia": "J",
+     "inicio": 540,
+     "fin": 659
+    }
+   ]
+  },
+  {
+   "nrc": "24715",
+   "clave": "ICCS 258",
+   "materia": "Desarrollo de Aplicaciones Web",
+   "seccion": "OO6",
+   "programas": [
+    "ICC"
+   ],
+   "bloques": [
+    {
+     "dia": "L",
+     "inicio": 780,
+     "fin": 839
+    },
+    {
+     "dia": "M",
+     "inicio": 780,
+     "fin": 899
+    },
+    {
+     "dia": "V",
+     "inicio": 780,
+     "fin": 899
+    }
+   ]
+  },
+  {
+   "nrc": "33713",
+   "clave": "ICCS 258",
+   "materia": "Desarrollo de Aplicaciones Web",
+   "seccion": "O11",
+   "programas": [
+    "ICC"
+   ],
+   "bloques": [
+    {
+     "dia": "L",
+     "inicio": 600,
+     "fin": 659
+    },
+    {
+     "dia": "A",
+     "inicio": 540,
+     "fin": 659
+    },
+    {
+     "dia": "J",
+     "inicio": 540,
+     "fin": 659
+    }
+   ]
+  },
+  {
+   "nrc": "25630",
+   "clave": "ICCS 259",
+   "materia": "Modelo de Redes",
+   "seccion": "OO1",
+   "programas": [
+    "ICC"
+   ],
+   "bloques": [
+    {
+     "dia": "L",
+     "inicio": 480,
+     "fin": 539
+    },
+    {
+     "dia": "A",
+     "inicio": 420,
+     "fin": 539
+    },
+    {
+     "dia": "J",
+     "inicio": 420,
+     "fin": 539
+    }
+   ]
+  },
+  {
+   "nrc": "25673",
+   "clave": "ICCS 259",
+   "materia": "Modelo de Redes",
+   "seccion": "OO3",
+   "programas": [
+    "ICC"
+   ],
+   "bloques": [
+    {
+     "dia": "L",
+     "inicio": 840,
+     "fin": 899
+    },
+    {
+     "dia": "A",
+     "inicio": 780,
+     "fin": 899
+    },
+    {
+     "dia": "J",
+     "inicio": 780,
+     "fin": 899
+    }
+   ]
+  },
+  {
+   "nrc": "25709",
+   "clave": "ICCS 259",
+   "materia": "Modelo de Redes",
+   "seccion": "OO5",
+   "programas": [
+    "ICC"
+   ],
+   "bloques": [
+    {
+     "dia": "L",
+     "inicio": 720,
+     "fin": 779
+    },
+    {
+     "dia": "A",
+     "inicio": 660,
+     "fin": 779
+    },
+    {
+     "dia": "J",
+     "inicio": 660,
+     "fin": 779
+    }
+   ]
+  },
+  {
+   "nrc": "25676",
+   "clave": "ICCS 260",
+   "materia": "Redes Inalambricas",
+   "seccion": "OO1",
+   "programas": [
+    "ICC"
+   ],
+   "bloques": [
+    {
+     "dia": "L",
+     "inicio": 420,
+     "fin": 479
+    },
+    {
+     "dia": "M",
+     "inicio": 420,
+     "fin": 539
+    },
+    {
+     "dia": "V",
+     "inicio": 420,
+     "fin": 539
+    }
+   ]
+  },
+  {
+   "nrc": "25719",
+   "clave": "ICCS 260",
+   "materia": "Redes Inalambricas",
+   "seccion": "OO2",
+   "programas": [
+    "ICC"
+   ],
+   "bloques": [
+    {
+     "dia": "L",
+     "inicio": 780,
+     "fin": 839
+    },
+    {
+     "dia": "M",
+     "inicio": 780,
+     "fin": 899
+    },
+    {
+     "dia": "V",
+     "inicio": 780,
+     "fin": 899
+    }
+   ]
+  },
+  {
+   "nrc": "25745",
+   "clave": "ICCS 260",
+   "materia": "Redes Inalambricas",
+   "seccion": "OO3",
+   "programas": [
+    "ICC"
+   ],
+   "bloques": [
+    {
+     "dia": "L",
+     "inicio": 1020,
+     "fin": 1079
+    },
+    {
+     "dia": "M",
+     "inicio": 1020,
+     "fin": 1139
+    },
+    {
+     "dia": "V",
+     "inicio": 1020,
+     "fin": 1139
+    }
+   ]
+  },
+  {
+   "nrc": "25766",
+   "clave": "ICCS 260",
+   "materia": "Redes Inalambricas",
+   "seccion": "OO4",
+   "programas": [
+    "ICC"
+   ],
+   "bloques": [
+    {
+     "dia": "L",
+     "inicio": 540,
+     "fin": 599
+    },
+    {
+     "dia": "M",
+     "inicio": 540,
+     "fin": 659
+    },
+    {
+     "dia": "V",
+     "inicio": 540,
+     "fin": 659
+    }
+   ]
+  },
+  {
+   "nrc": "25606",
+   "clave": "ICCS 600",
+   "materia": "Metodos Numericos",
+   "seccion": "OO1",
+   "programas": [
+    "ICC"
+   ],
+   "bloques": [
+    {
+     "dia": "L",
+     "inicio": 660,
+     "fin": 719
+    },
+    {
+     "dia": "M",
+     "inicio": 660,
+     "fin": 779
+    },
+    {
+     "dia": "V",
+     "inicio": 660,
+     "fin": 779
+    }
+   ]
+  },
+  {
+   "nrc": "33969",
+   "clave": "ICCS 600",
+   "materia": "Metodos Numericos",
+   "seccion": "OO2",
+   "programas": [
+    "ICC"
+   ],
+   "bloques": [
+    {
+     "dia": "L",
+     "inicio": 660,
+     "fin": 719
+    },
+    {
+     "dia": "M",
+     "inicio": 660,
+     "fin": 779
+    },
+    {
+     "dia": "V",
+     "inicio": 660,
+     "fin": 779
+    }
+   ]
+  },
+  {
+   "nrc": "21465",
+   "clave": "ICCS 605",
+   "materia": "Maquinas de Aprendizaje",
+   "seccion": "OO2",
+   "programas": [
+    "ICC"
+   ],
+   "bloques": [
+    {
+     "dia": "L",
+     "inicio": 600,
+     "fin": 659
+    },
+    {
+     "dia": "A",
+     "inicio": 540,
+     "fin": 659
+    },
+    {
+     "dia": "J",
+     "inicio": 540,
+     "fin": 659
+    }
+   ]
+  },
+  {
+   "nrc": "25524",
+   "clave": "ICCS 605",
+   "materia": "Maquinas de Aprendizaje",
+   "seccion": "OO1",
+   "programas": [
+    "ICC"
+   ],
+   "bloques": [
+    {
+     "dia": "L",
+     "inicio": 720,
+     "fin": 779
+    },
+    {
+     "dia": "A",
+     "inicio": 660,
+     "fin": 779
+    },
+    {
+     "dia": "J",
+     "inicio": 660,
+     "fin": 779
+    }
+   ]
+  },
+  {
+   "nrc": "21364",
+   "clave": "ICCS 607",
+   "materia": "Tratamiento de la Informacion",
+   "seccion": "OO1",
+   "programas": [
+    "ICC"
+   ],
+   "bloques": [
+    {
+     "dia": "L",
+     "inicio": 1020,
+     "fin": 1079
+    },
+    {
+     "dia": "M",
+     "inicio": 1020,
+     "fin": 1139
+    },
+    {
+     "dia": "V",
+     "inicio": 1020,
+     "fin": 1139
+    }
+   ]
+  },
+  {
+   "nrc": "21431",
+   "clave": "ICCS 616",
+   "materia": "Vision y Animacion por Comput.",
+   "seccion": "OO1",
+   "programas": [
+    "ICC"
+   ],
+   "bloques": [
+    {
+     "dia": "L",
+     "inicio": 600,
+     "fin": 659
+    },
+    {
+     "dia": "A",
+     "inicio": 540,
+     "fin": 659
+    },
+    {
+     "dia": "J",
+     "inicio": 540,
+     "fin": 659
+    }
+   ]
+  },
+  {
+   "nrc": "25805",
+   "clave": "ICCS 617",
+   "materia": "Robotica Aplicada",
+   "seccion": "OO1",
+   "programas": [
+    "ICC"
+   ],
+   "bloques": [
+    {
+     "dia": "L",
+     "inicio": 720,
+     "fin": 779
+    },
+    {
+     "dia": "A",
+     "inicio": 660,
+     "fin": 779
+    },
+    {
+     "dia": "J",
+     "inicio": 660,
+     "fin": 779
+    }
+   ]
+  },
+  {
+   "nrc": "24489",
+   "clave": "IDDS 001",
+   "materia": "Administracion de Proyectos Idioma Inglés",
+   "seccion": "108",
+   "programas": [
+    "CCO",
+    "ICC",
+    "ITI"
+   ],
+   "bloques": [
+    {
+     "dia": "A",
+     "inicio": 660,
+     "fin": 779
+    },
+    {
+     "dia": "J",
+     "inicio": 660,
+     "fin": 779
+    }
+   ]
+  },
+  {
+   "nrc": "24525",
+   "clave": "IDDS 001",
+   "materia": "Administracion de Proyectos Idioma Inglés",
+   "seccion": "109",
+   "programas": [
+    "CCO",
+    "ICC",
+    "ITI"
+   ],
+   "bloques": [
+    {
+     "dia": "M",
+     "inicio": 420,
+     "fin": 539
+    },
+    {
+     "dia": "V",
+     "inicio": 420,
+     "fin": 539
+    }
+   ]
+  },
+  {
+   "nrc": "34619",
+   "clave": "IDDS 001",
+   "materia": "Administracion de Proyectos Idioma Inglés",
+   "seccion": "113",
+   "programas": [
+    "CCO",
+    "ICC",
+    "ITI"
+   ],
+   "bloques": [
+    {
+     "dia": "A",
+     "inicio": 780,
+     "fin": 899
+    },
+    {
+     "dia": "J",
+     "inicio": 780,
+     "fin": 899
+    }
+   ]
+  },
+  {
+   "nrc": "24542",
+   "clave": "IDDS 002",
+   "materia": "Proyectos I + D I",
+   "seccion": "101",
+   "programas": [
+    "CCO",
+    "ICC",
+    "ITI"
+   ],
+   "bloques": [
+    {
+     "dia": "A",
+     "inicio": 420,
+     "fin": 539
+    },
+    {
+     "dia": "J",
+     "inicio": 420,
+     "fin": 539
+    }
+   ]
+  },
+  {
+   "nrc": "34574",
+   "clave": "IDDS 002",
+   "materia": "Proyectos I + D I",
+   "seccion": "111",
+   "programas": [
+    "CCO",
+    "ICC",
+    "ITI"
+   ],
+   "bloques": [
+    {
+     "dia": "A",
+     "inicio": 1020,
+     "fin": 1139
+    },
+    {
+     "dia": "J",
+     "inicio": 1020,
+     "fin": 1139
+    }
+   ]
+  },
+  {
+   "nrc": "24959",
+   "clave": "ISCC 200",
+   "materia": "Dllo. de Aplicaciones Moviles",
+   "seccion": "OO2",
+   "programas": [
+    "ICC"
+   ],
+   "bloques": [
+    {
+     "dia": "L",
+     "inicio": 780,
+     "fin": 839
+    },
+    {
+     "dia": "M",
+     "inicio": 780,
+     "fin": 899
+    },
+    {
+     "dia": "V",
+     "inicio": 780,
+     "fin": 899
+    }
+   ]
+  },
+  {
+   "nrc": "25024",
+   "clave": "ISCC 200",
+   "materia": "Dllo. de Aplicaciones Moviles",
+   "seccion": "OO5",
+   "programas": [
+    "ICC"
+   ],
+   "bloques": [
+    {
+     "dia": "L",
+     "inicio": 540,
+     "fin": 599
+    },
+    {
+     "dia": "M",
+     "inicio": 540,
+     "fin": 659
+    },
+    {
+     "dia": "V",
+     "inicio": 540,
+     "fin": 659
+    }
+   ]
+  },
+  {
+   "nrc": "21970",
+   "clave": "ISCC 201",
+   "materia": "Arquitectura de Computadoras",
+   "seccion": "OO2",
+   "programas": [
+    "ICC"
+   ],
+   "bloques": [
+    {
+     "dia": "L",
+     "inicio": 1080,
+     "fin": 1139
+    },
+    {
+     "dia": "A",
+     "inicio": 1020,
+     "fin": 1139
+    },
+    {
+     "dia": "J",
+     "inicio": 1020,
+     "fin": 1139
+    }
+   ]
+  },
+  {
+   "nrc": "22006",
+   "clave": "ISCC 201",
+   "materia": "Arquitectura de Computadoras",
+   "seccion": "OO4",
+   "programas": [
+    "ICC"
+   ],
+   "bloques": [
+    {
+     "dia": "L",
+     "inicio": 840,
+     "fin": 899
+    },
+    {
+     "dia": "A",
+     "inicio": 780,
+     "fin": 899
+    },
+    {
+     "dia": "J",
+     "inicio": 780,
+     "fin": 899
+    }
+   ]
+  },
+  {
+   "nrc": "22041",
+   "clave": "ISCC 201",
+   "materia": "Arquitectura de Computadoras",
+   "seccion": "OO5",
+   "programas": [
+    "ICC"
+   ],
+   "bloques": [
+    {
+     "dia": "L",
+     "inicio": 780,
+     "fin": 839
+    },
+    {
+     "dia": "M",
+     "inicio": 780,
+     "fin": 899
+    },
+    {
+     "dia": "V",
+     "inicio": 780,
+     "fin": 899
+    }
+   ]
+  },
+  {
+   "nrc": "22086",
+   "clave": "ISCC 201",
+   "materia": "Arquitectura de Computadoras",
+   "seccion": "OO6",
+   "programas": [
+    "ICC"
+   ],
+   "bloques": [
+    {
+     "dia": "L",
+     "inicio": 420,
+     "fin": 479
+    },
+    {
+     "dia": "M",
+     "inicio": 420,
+     "fin": 539
+    },
+    {
+     "dia": "V",
+     "inicio": 420,
+     "fin": 539
+    }
+   ]
+  },
+  {
+   "nrc": "33228",
+   "clave": "ISCC 201",
+   "materia": "Arquitectura de Computadoras",
+   "seccion": "OO7",
+   "programas": [
+    "ICC"
+   ],
+   "bloques": [
+    {
+     "dia": "L",
+     "inicio": 420,
+     "fin": 479
+    },
+    {
+     "dia": "M",
+     "inicio": 420,
+     "fin": 539
+    },
+    {
+     "dia": "V",
+     "inicio": 420,
+     "fin": 539
+    }
+   ]
+  },
+  {
+   "nrc": "25687",
+   "clave": "ISCC 202",
+   "materia": "Sistemas Empotrados",
+   "seccion": "OO2",
+   "programas": [
+    "ICC"
+   ],
+   "bloques": [
+    {
+     "dia": "L",
+     "inicio": 960,
+     "fin": 1019
+    },
+    {
+     "dia": "A",
+     "inicio": 900,
+     "fin": 1019
+    },
+    {
+     "dia": "J",
+     "inicio": 900,
+     "fin": 1019
+    }
+   ]
+  },
+  {
+   "nrc": "25705",
+   "clave": "ISCC 202",
+   "materia": "Sistemas Empotrados",
+   "seccion": "OO4",
+   "programas": [
+    "ICC"
+   ],
+   "bloques": [
+    {
+     "dia": "L",
+     "inicio": 660,
+     "fin": 719
+    },
+    {
+     "dia": "M",
+     "inicio": 660,
+     "fin": 779
+    },
+    {
+     "dia": "V",
+     "inicio": 660,
+     "fin": 779
+    }
+   ]
+  },
+  {
+   "nrc": "24849",
+   "clave": "ISCO 200",
+   "materia": "Ingenieria de Software",
+   "seccion": "OO7",
+   "programas": [
+    "CCO",
+    "ICC"
+   ],
+   "bloques": [
+    {
+     "dia": "L",
+     "inicio": 540,
+     "fin": 599
+    },
+    {
+     "dia": "M",
+     "inicio": 540,
+     "fin": 659
+    },
+    {
+     "dia": "V",
+     "inicio": 540,
+     "fin": 659
+    }
+   ]
+  },
+  {
+   "nrc": "24892",
+   "clave": "ISCO 200",
+   "materia": "Ingenieria de Software",
+   "seccion": "OO5",
+   "programas": [
+    "CCO",
+    "ICC"
+   ],
+   "bloques": [
+    {
+     "dia": "L",
+     "inicio": 780,
+     "fin": 839
+    },
+    {
+     "dia": "M",
+     "inicio": 780,
+     "fin": 899
+    },
+    {
+     "dia": "V",
+     "inicio": 780,
+     "fin": 899
+    }
+   ]
+  },
+  {
+   "nrc": "24913",
+   "clave": "ISCO 200",
+   "materia": "Ingenieria de Software",
+   "seccion": "OO4",
+   "programas": [
+    "CCO",
+    "ICC"
+   ],
+   "bloques": [
+    {
+     "dia": "L",
+     "inicio": 960,
+     "fin": 1019
+    },
+    {
+     "dia": "A",
+     "inicio": 900,
+     "fin": 1019
+    },
+    {
+     "dia": "J",
+     "inicio": 900,
+     "fin": 1019
+    }
+   ]
+  },
+  {
+   "nrc": "24927",
+   "clave": "ISCO 200",
+   "materia": "Ingenieria de Software",
+   "seccion": "OO2",
+   "programas": [
+    "CCO",
+    "ICC"
+   ],
+   "bloques": [
+    {
+     "dia": "L",
+     "inicio": 600,
+     "fin": 659
+    },
+    {
+     "dia": "A",
+     "inicio": 540,
+     "fin": 659
+    },
+    {
+     "dia": "J",
+     "inicio": 540,
+     "fin": 659
+    }
+   ]
+  },
+  {
+   "nrc": "24941",
+   "clave": "ISCO 200",
+   "materia": "Ingenieria de Software",
+   "seccion": "OO1",
+   "programas": [
+    "CCO",
+    "ICC"
+   ],
+   "bloques": [
+    {
+     "dia": "L",
+     "inicio": 480,
+     "fin": 539
+    },
+    {
+     "dia": "A",
+     "inicio": 420,
+     "fin": 539
+    },
+    {
+     "dia": "J",
+     "inicio": 420,
+     "fin": 539
+    }
+   ]
+  },
+  {
+   "nrc": "24598",
+   "clave": "ISCO 201",
+   "materia": "Analisis y Diseno de Algoritm",
+   "seccion": "O1O",
+   "programas": [
+    "CCO",
+    "ICC"
+   ],
+   "bloques": [
+    {
+     "dia": "L",
+     "inicio": 660,
+     "fin": 719
+    },
+    {
+     "dia": "M",
+     "inicio": 660,
+     "fin": 779
+    },
+    {
+     "dia": "V",
+     "inicio": 660,
+     "fin": 779
+    }
+   ]
+  },
+  {
+   "nrc": "24615",
+   "clave": "ISCO 201",
+   "materia": "Analisis y Diseno de Algoritm",
+   "seccion": "OO1",
+   "programas": [
+    "CCO",
+    "ICC"
+   ],
+   "bloques": [
+    {
+     "dia": "L",
+     "inicio": 540,
+     "fin": 599
+    },
+    {
+     "dia": "M",
+     "inicio": 540,
+     "fin": 659
+    },
+    {
+     "dia": "V",
+     "inicio": 540,
+     "fin": 659
+    }
+   ]
+  },
+  {
+   "nrc": "24652",
+   "clave": "ISCO 201",
+   "materia": "Analisis y Diseno de Algoritm",
+   "seccion": "OO3",
+   "programas": [
+    "CCO",
+    "ICC"
+   ],
+   "bloques": [
+    {
+     "dia": "L",
+     "inicio": 840,
+     "fin": 899
+    },
+    {
+     "dia": "A",
+     "inicio": 780,
+     "fin": 899
+    },
+    {
+     "dia": "J",
+     "inicio": 780,
+     "fin": 899
+    }
+   ]
+  },
+  {
+   "nrc": "24665",
+   "clave": "ISCO 201",
+   "materia": "Analisis y Diseno de Algoritm",
+   "seccion": "OO4",
+   "programas": [
+    "CCO",
+    "ICC"
+   ],
+   "bloques": [
+    {
+     "dia": "L",
+     "inicio": 720,
+     "fin": 779
+    },
+    {
+     "dia": "A",
+     "inicio": 660,
+     "fin": 779
+    },
+    {
+     "dia": "J",
+     "inicio": 660,
+     "fin": 779
+    }
+   ]
+  },
+  {
+   "nrc": "24555",
+   "clave": "ISTI 200",
+   "materia": "Ingenieria de Software II",
+   "seccion": "OO1",
+   "programas": [
+    "ITI"
+   ],
+   "bloques": [
+    {
+     "dia": "L",
+     "inicio": 660,
+     "fin": 719
+    },
+    {
+     "dia": "M",
+     "inicio": 660,
+     "fin": 779
+    },
+    {
+     "dia": "V",
+     "inicio": 660,
+     "fin": 779
+    }
+   ]
+  },
+  {
+   "nrc": "24644",
+   "clave": "ISTI 200",
+   "materia": "Ingenieria de Software II",
+   "seccion": "OO3",
+   "programas": [
+    "ITI"
+   ],
+   "bloques": [
+    {
+     "dia": "L",
+     "inicio": 780,
+     "fin": 839
+    },
+    {
+     "dia": "M",
+     "inicio": 780,
+     "fin": 899
+    },
+    {
+     "dia": "V",
+     "inicio": 780,
+     "fin": 899
+    }
+   ]
+  },
+  {
+   "nrc": "24357",
+   "clave": "ISTI 201",
+   "materia": "Administracion de Redes",
+   "seccion": "OO1",
+   "programas": [
+    "ITI"
+   ],
+   "bloques": [
+    {
+     "dia": "L",
+     "inicio": 660,
+     "fin": 719
+    },
+    {
+     "dia": "M",
+     "inicio": 660,
+     "fin": 779
+    },
+    {
+     "dia": "V",
+     "inicio": 660,
+     "fin": 779
+    }
+   ]
+  },
+  {
+   "nrc": "24382",
+   "clave": "ISTI 201",
+   "materia": "Administracion de Redes",
+   "seccion": "OO2",
+   "programas": [
+    "ITI"
+   ],
+   "bloques": [
+    {
+     "dia": "L",
+     "inicio": 720,
+     "fin": 779
+    },
+    {
+     "dia": "A",
+     "inicio": 660,
+     "fin": 779
+    },
+    {
+     "dia": "J",
+     "inicio": 660,
+     "fin": 779
+    }
+   ]
+  },
+  {
+   "nrc": "25877",
+   "clave": "ISTI 201",
+   "materia": "Administracion de Redes",
+   "seccion": "OO4",
+   "programas": [
+    "ITI"
+   ],
+   "bloques": [
+    {
+     "dia": "L",
+     "inicio": 960,
+     "fin": 1019
+    },
+    {
+     "dia": "A",
+     "inicio": 900,
+     "fin": 1019
+    },
+    {
+     "dia": "J",
+     "inicio": 900,
+     "fin": 1019
+    }
+   ]
+  },
+  {
+   "nrc": "25790",
+   "clave": "ISTI 202",
+   "materia": "Inteligencia de Negocios",
+   "seccion": "OO2",
+   "programas": [
+    "ITI"
+   ],
+   "bloques": [
+    {
+     "dia": "L",
+     "inicio": 540,
+     "fin": 599
+    },
+    {
+     "dia": "M",
+     "inicio": 540,
+     "fin": 659
+    },
+    {
+     "dia": "V",
+     "inicio": 540,
+     "fin": 659
+    }
+   ]
+  },
+  {
+   "nrc": "25851",
+   "clave": "ISTI 203",
+   "materia": "Prog. de Dispositivos Moviles",
+   "seccion": "OO1",
+   "programas": [
+    "ITI"
+   ],
+   "bloques": [
+    {
+     "dia": "L",
+     "inicio": 1200,
+     "fin": 1259
+    },
+    {
+     "dia": "A",
+     "inicio": 1140,
+     "fin": 1259
+    },
+    {
+     "dia": "J",
+     "inicio": 1140,
+     "fin": 1259
+    }
+   ]
+  },
+  {
+   "nrc": "25846",
+   "clave": "ISTI 204",
+   "materia": "Trabajo Colaborativo",
+   "seccion": "OO2",
+   "programas": [
+    "ITI"
+   ],
+   "bloques": [
+    {
+     "dia": "L",
+     "inicio": 420,
+     "fin": 479
+    },
+    {
+     "dia": "M",
+     "inicio": 420,
+     "fin": 539
+    },
+    {
+     "dia": "V",
+     "inicio": 420,
+     "fin": 539
+    }
+   ]
+  },
+  {
+   "nrc": "25856",
+   "clave": "ISTI 204",
+   "materia": "Trabajo Colaborativo",
+   "seccion": "OO3",
+   "programas": [
+    "ITI"
+   ],
+   "bloques": [
+    {
+     "dia": "L",
+     "inicio": 960,
+     "fin": 1019
+    },
+    {
+     "dia": "A",
+     "inicio": 900,
+     "fin": 1019
+    },
+    {
+     "dia": "J",
+     "inicio": 900,
+     "fin": 1019
+    }
+   ]
+  },
+  {
+   "nrc": "34612",
+   "clave": "ISTI 204",
+   "materia": "Trabajo Colaborativo",
+   "seccion": "OO4",
+   "programas": [
+    "ITI"
+   ],
+   "bloques": [
+    {
+     "dia": "L",
+     "inicio": 420,
+     "fin": 479
+    },
+    {
+     "dia": "M",
+     "inicio": 420,
+     "fin": 539
+    },
+    {
+     "dia": "V",
+     "inicio": 420,
+     "fin": 539
+    }
+   ]
+  },
+  {
+   "nrc": "34579",
+   "clave": "ITIS 008",
+   "materia": "Matematicas Discretas",
+   "seccion": "OO2",
+   "programas": [
+    "ITI"
+   ],
+   "bloques": [
+    {
+     "dia": "L",
+     "inicio": 720,
+     "fin": 779
+    },
+    {
+     "dia": "A",
+     "inicio": 660,
+     "fin": 779
+    },
+    {
+     "dia": "J",
+     "inicio": 660,
+     "fin": 779
+    }
+   ]
+  },
+  {
+   "nrc": "25872",
+   "clave": "ITIS 009",
+   "materia": "Probabilidad y Estadistica",
+   "seccion": "OO2",
+   "programas": [
+    "ITI"
+   ],
+   "bloques": [
+    {
+     "dia": "L",
+     "inicio": 600,
+     "fin": 659
+    },
+    {
+     "dia": "A",
+     "inicio": 540,
+     "fin": 659
+    },
+    {
+     "dia": "J",
+     "inicio": 540,
+     "fin": 659
+    }
+   ]
+  },
+  {
+   "nrc": "25871",
+   "clave": "ITIS 012",
+   "materia": "Metodos Estadisticos",
+   "seccion": "OO2",
+   "programas": [
+    "ITI"
+   ],
+   "bloques": [
+    {
+     "dia": "L",
+     "inicio": 600,
+     "fin": 659
+    },
+    {
+     "dia": "A",
+     "inicio": 540,
+     "fin": 659
+    },
+    {
+     "dia": "J",
+     "inicio": 540,
+     "fin": 659
+    }
+   ]
+  },
+  {
+   "nrc": "24574",
+   "clave": "ITIS 013",
+   "materia": "Ingenieria de Software I",
+   "seccion": "OO2",
+   "programas": [
+    "ITI"
+   ],
+   "bloques": [
+    {
+     "dia": "L",
+     "inicio": 660,
+     "fin": 719
+    },
+    {
+     "dia": "M",
+     "inicio": 660,
+     "fin": 779
+    },
+    {
+     "dia": "V",
+     "inicio": 660,
+     "fin": 779
+    }
+   ]
+  },
+  {
+   "nrc": "22181",
+   "clave": "ITIS 014",
+   "materia": "Diseno de Base de Datos",
+   "seccion": "OO3",
+   "programas": [
+    "ITI"
+   ],
+   "bloques": [
+    {
+     "dia": "L",
+     "inicio": 540,
+     "fin": 599
+    },
+    {
+     "dia": "M",
+     "inicio": 540,
+     "fin": 659
+    },
+    {
+     "dia": "V",
+     "inicio": 540,
+     "fin": 659
+    }
+   ]
+  },
+  {
+   "nrc": "25852",
+   "clave": "ITIS 250",
+   "materia": "Redes y Servicios",
+   "seccion": "OO4",
+   "programas": [
+    "ITI"
+   ],
+   "bloques": [
+    {
+     "dia": "L",
+     "inicio": 780,
+     "fin": 839
+    },
+    {
+     "dia": "M",
+     "inicio": 780,
+     "fin": 899
+    },
+    {
+     "dia": "V",
+     "inicio": 780,
+     "fin": 899
+    }
+   ]
+  },
+  {
+   "nrc": "25887",
+   "clave": "ITIS 250",
+   "materia": "Redes y Servicios",
+   "seccion": "OO2",
+   "programas": [
+    "ITI"
+   ],
+   "bloques": [
+    {
+     "dia": "L",
+     "inicio": 720,
+     "fin": 779
+    },
+    {
+     "dia": "A",
+     "inicio": 660,
+     "fin": 779
+    },
+    {
+     "dia": "J",
+     "inicio": 660,
+     "fin": 779
+    }
+   ]
+  },
+  {
+   "nrc": "24495",
+   "clave": "ITIS 251",
+   "materia": "Integr.de Sistemas y Arquitect",
+   "seccion": "OO2",
+   "programas": [
+    "ITI"
+   ],
+   "bloques": [
+    {
+     "dia": "L",
+     "inicio": 660,
+     "fin": 719
+    },
+    {
+     "dia": "M",
+     "inicio": 660,
+     "fin": 779
+    },
+    {
+     "dia": "V",
+     "inicio": 660,
+     "fin": 779
+    }
+   ]
+  },
+  {
+   "nrc": "24522",
+   "clave": "ITIS 251",
+   "materia": "Integr.de Sistemas y Arquitect",
+   "seccion": "OO1",
+   "programas": [
+    "ITI"
+   ],
+   "bloques": [
+    {
+     "dia": "L",
+     "inicio": 840,
+     "fin": 899
+    },
+    {
+     "dia": "A",
+     "inicio": 780,
+     "fin": 899
+    },
+    {
+     "dia": "J",
+     "inicio": 780,
+     "fin": 899
+    }
+   ]
+  },
+  {
+   "nrc": "24339",
+   "clave": "ITIS 252",
+   "materia": "Administrac. de Bases de Datos",
+   "seccion": "OO3",
+   "programas": [
+    "ITI"
+   ],
+   "bloques": [
+    {
+     "dia": "L",
+     "inicio": 540,
+     "fin": 599
+    },
+    {
+     "dia": "M",
+     "inicio": 540,
+     "fin": 659
+    },
+    {
+     "dia": "V",
+     "inicio": 540,
+     "fin": 659
+    }
+   ]
+  },
+  {
+   "nrc": "34747",
+   "clave": "ITIS 252",
+   "materia": "Administrac. de Bases de Datos",
+   "seccion": "OO4",
+   "programas": [
+    "ITI"
+   ],
+   "bloques": [
+    {
+     "dia": "L",
+     "inicio": 540,
+     "fin": 599
+    },
+    {
+     "dia": "M",
+     "inicio": 540,
+     "fin": 659
+    },
+    {
+     "dia": "V",
+     "inicio": 540,
+     "fin": 659
+    }
+   ]
+  },
+  {
+   "nrc": "21826",
+   "clave": "ITIS 253",
+   "materia": "Fund.de la Programacion Logica",
+   "seccion": "OO2",
+   "programas": [
+    "ITI"
+   ],
+   "bloques": [
+    {
+     "dia": "M",
+     "inicio": 900,
+     "fin": 1019
+    },
+    {
+     "dia": "V",
+     "inicio": 900,
+     "fin": 1019
+    }
+   ]
+  },
+  {
+   "nrc": "21905",
+   "clave": "ITIS 253",
+   "materia": "Fund.de la Programacion Logica",
+   "seccion": "OO1",
+   "programas": [
+    "ITI"
+   ],
+   "bloques": [
+    {
+     "dia": "A",
+     "inicio": 540,
+     "fin": 659
+    },
+    {
+     "dia": "J",
+     "inicio": 540,
+     "fin": 659
+    }
+   ]
+  },
+  {
+   "nrc": "40312",
+   "clave": "ITIS 253",
+   "materia": "Fund.de la Programacion Logica",
+   "seccion": "OO5",
+   "programas": [
+    "ITI"
+   ],
+   "bloques": [
+    {
+     "dia": "M",
+     "inicio": 660,
+     "fin": 779
+    },
+    {
+     "dia": "V",
+     "inicio": 660,
+     "fin": 779
+    }
+   ]
+  },
+  {
+   "nrc": "24403",
+   "clave": "ITIS 254",
+   "materia": "Admon. de Sistemas Operativos",
+   "seccion": "OO1",
+   "programas": [
+    "ITI"
+   ],
+   "bloques": [
+    {
+     "dia": "L",
+     "inicio": 960,
+     "fin": 1019
+    },
+    {
+     "dia": "A",
+     "inicio": 900,
+     "fin": 1019
+    },
+    {
+     "dia": "J",
+     "inicio": 900,
+     "fin": 1019
+    },
+    {
+     "dia": "S",
+     "inicio": 900,
+     "fin": 959
+    }
+   ]
+  },
+  {
+   "nrc": "24424",
+   "clave": "ITIS 254",
+   "materia": "Admon. de Sistemas Operativos",
+   "seccion": "OO2",
+   "programas": [
+    "ITI"
+   ],
+   "bloques": [
+    {
+     "dia": "L",
+     "inicio": 720,
+     "fin": 779
+    },
+    {
+     "dia": "A",
+     "inicio": 660,
+     "fin": 779
+    },
+    {
+     "dia": "J",
+     "inicio": 660,
+     "fin": 779
+    },
+    {
+     "dia": "S",
+     "inicio": 720,
+     "fin": 779
+    }
+   ]
+  },
+  {
+   "nrc": "25869",
+   "clave": "ITIS 255",
+   "materia": "Tecnologias Web",
+   "seccion": "OO4",
+   "programas": [
+    "ITI"
+   ],
+   "bloques": [
+    {
+     "dia": "L",
+     "inicio": 540,
+     "fin": 599
+    },
+    {
+     "dia": "M",
+     "inicio": 540,
+     "fin": 659
+    },
+    {
+     "dia": "V",
+     "inicio": 540,
+     "fin": 659
+    }
+   ]
+  },
+  {
+   "nrc": "24591",
+   "clave": "ITIS 256",
+   "materia": "Computo Distribuido",
+   "seccion": "OO2",
+   "programas": [
+    "ITI"
+   ],
+   "bloques": [
+    {
+     "dia": "L",
+     "inicio": 720,
+     "fin": 779
+    },
+    {
+     "dia": "A",
+     "inicio": 660,
+     "fin": 779
+    },
+    {
+     "dia": "J",
+     "inicio": 660,
+     "fin": 779
+    }
+   ]
+  },
+  {
+   "nrc": "25836",
+   "clave": "ITIS 257",
+   "materia": "Modelos de Desarrollo Web",
+   "seccion": "OO3",
+   "programas": [
+    "ITI"
+   ],
+   "bloques": [
+    {
+     "dia": "L",
+     "inicio": 840,
+     "fin": 899
+    },
+    {
+     "dia": "A",
+     "inicio": 780,
+     "fin": 899
+    },
+    {
+     "dia": "J",
+     "inicio": 780,
+     "fin": 899
+    }
+   ]
+  },
+  {
+   "nrc": "25866",
+   "clave": "ITIS 257",
+   "materia": "Modelos de Desarrollo Web",
+   "seccion": "OO1",
+   "programas": [
+    "ITI"
+   ],
+   "bloques": [
+    {
+     "dia": "L",
+     "inicio": 660,
+     "fin": 719
+    },
+    {
+     "dia": "M",
+     "inicio": 660,
+     "fin": 779
+    },
+    {
+     "dia": "V",
+     "inicio": 660,
+     "fin": 779
+    }
+   ]
+  },
+  {
+   "nrc": "25879",
+   "clave": "ITIS 257",
+   "materia": "Modelos de Desarrollo Web",
+   "seccion": "OO2",
+   "programas": [
+    "ITI"
+   ],
+   "bloques": [
+    {
+     "dia": "L",
+     "inicio": 720,
+     "fin": 779
+    },
+    {
+     "dia": "A",
+     "inicio": 660,
+     "fin": 779
+    },
+    {
+     "dia": "J",
+     "inicio": 660,
+     "fin": 779
+    }
+   ]
+  },
+  {
+   "nrc": "25854",
+   "clave": "ITIS 258",
+   "materia": "Mineria de Datos",
+   "seccion": "OO2",
+   "programas": [
+    "ITI"
+   ],
+   "bloques": [
+    {
+     "dia": "L",
+     "inicio": 420,
+     "fin": 479
+    },
+    {
+     "dia": "M",
+     "inicio": 420,
+     "fin": 539
+    },
+    {
+     "dia": "V",
+     "inicio": 420,
+     "fin": 539
+    }
+   ]
+  },
+  {
+   "nrc": "40123",
+   "clave": "ITIS 258",
+   "materia": "Mineria de Datos",
+   "seccion": "OO5",
+   "programas": [
+    "ITI"
+   ],
+   "bloques": [
+    {
+     "dia": "L",
+     "inicio": 480,
+     "fin": 539
+    },
+    {
+     "dia": "A",
+     "inicio": 420,
+     "fin": 539
+    },
+    {
+     "dia": "J",
+     "inicio": 420,
+     "fin": 539
+    }
+   ]
+  },
+  {
+   "nrc": "22087",
+   "clave": "ITIS 259",
+   "materia": "Diseno de la Interaccion",
+   "seccion": "OO1",
+   "programas": [
+    "ITI"
+   ],
+   "bloques": [
+    {
+     "dia": "L",
+     "inicio": 900,
+     "fin": 959
+    },
+    {
+     "dia": "M",
+     "inicio": 900,
+     "fin": 1019
+    },
+    {
+     "dia": "V",
+     "inicio": 900,
+     "fin": 1019
+    }
+   ]
+  },
+  {
+   "nrc": "25842",
+   "clave": "ITIS 260",
+   "materia": "Servicios Web",
+   "seccion": "OO1",
+   "programas": [
+    "ITI"
+   ],
+   "bloques": [
+    {
+     "dia": "L",
+     "inicio": 900,
+     "fin": 959
+    },
+    {
+     "dia": "M",
+     "inicio": 900,
+     "fin": 1019
+    },
+    {
+     "dia": "V",
+     "inicio": 900,
+     "fin": 1019
+    }
+   ]
+  },
+  {
+   "nrc": "25859",
+   "clave": "ITIS 260",
+   "materia": "Servicios Web",
+   "seccion": "OO2",
+   "programas": [
+    "ITI"
+   ],
+   "bloques": [
+    {
+     "dia": "L",
+     "inicio": 540,
+     "fin": 599
+    },
+    {
+     "dia": "M",
+     "inicio": 540,
+     "fin": 659
+    },
+    {
+     "dia": "V",
+     "inicio": 540,
+     "fin": 659
+    }
+   ]
+  },
+  {
+   "nrc": "21648",
+   "clave": "ITIS 261",
+   "materia": "Control de Calidad de Software",
+   "seccion": "OO1",
+   "programas": [
+    "ITI"
+   ],
+   "bloques": [
+    {
+     "dia": "L",
+     "inicio": 840,
+     "fin": 899
+    },
+    {
+     "dia": "A",
+     "inicio": 780,
+     "fin": 899
+    },
+    {
+     "dia": "J",
+     "inicio": 780,
+     "fin": 899
+    }
+   ]
+  },
+  {
+   "nrc": "21692",
+   "clave": "ITIS 261",
+   "materia": "Control de Calidad de Software",
+   "seccion": "OO2",
+   "programas": [
+    "ITI"
+   ],
+   "bloques": [
+    {
+     "dia": "L",
+     "inicio": 660,
+     "fin": 719
+    },
+    {
+     "dia": "M",
+     "inicio": 660,
+     "fin": 779
+    },
+    {
+     "dia": "V",
+     "inicio": 660,
+     "fin": 779
+    }
+   ]
+  },
+  {
+   "nrc": "21489",
+   "clave": "ITIS 601",
+   "materia": "Computo Orientado a Servicios",
+   "seccion": "OO1",
+   "programas": [
+    "ITI"
+   ],
+   "bloques": [
+    {
+     "dia": "L",
+     "inicio": 660,
+     "fin": 719
+    },
+    {
+     "dia": "M",
+     "inicio": 660,
+     "fin": 779
+    },
+    {
+     "dia": "V",
+     "inicio": 660,
+     "fin": 779
+    }
+   ]
+  },
+  {
+   "nrc": "24474",
+   "clave": "ITIS 604",
+   "materia": "Inteligencia Artificial",
+   "seccion": "OO1",
+   "programas": [
+    "ITI"
+   ],
+   "bloques": [
+    {
+     "dia": "L",
+     "inicio": 780,
+     "fin": 839
+    },
+    {
+     "dia": "M",
+     "inicio": 780,
+     "fin": 899
+    },
+    {
+     "dia": "V",
+     "inicio": 780,
+     "fin": 899
+    }
+   ]
+  },
+  {
+   "nrc": "34624",
+   "clave": "ITIS 607",
+   "materia": "Investigacion de Operaciones",
+   "seccion": "OO2",
+   "programas": [
+    "ITI"
+   ],
+   "bloques": [
+    {
+     "dia": "L",
+     "inicio": 720,
+     "fin": 779
+    },
+    {
+     "dia": "A",
+     "inicio": 660,
+     "fin": 779
+    },
+    {
+     "dia": "J",
+     "inicio": 660,
+     "fin": 779
+    }
+   ]
+  },
+  {
+   "nrc": "24537",
+   "clave": "ITIS 608",
+   "materia": "Int.al Computo de Alto Rendimi",
+   "seccion": "OO1",
+   "programas": [
+    "ITI"
+   ],
+   "bloques": [
+    {
+     "dia": "L",
+     "inicio": 1080,
+     "fin": 1139
+    },
+    {
+     "dia": "A",
+     "inicio": 1020,
+     "fin": 1139
+    },
+    {
+     "dia": "J",
+     "inicio": 1020,
+     "fin": 1139
+    }
+   ]
+  },
+  {
+   "nrc": "25875",
+   "clave": "ITIS 612",
+   "materia": "Teoria de Decisiones",
+   "seccion": "OO1",
+   "programas": [
+    "ITI"
+   ],
+   "bloques": [
+    {
+     "dia": "L",
+     "inicio": 1080,
+     "fin": 1139
+    },
+    {
+     "dia": "A",
+     "inicio": 1020,
+     "fin": 1139
+    },
+    {
+     "dia": "J",
+     "inicio": 1020,
+     "fin": 1139
+    }
+   ]
+  },
+  {
+   "nrc": "25855",
+   "clave": "ITIS 703",
+   "materia": "Manten. de Equ. y Redes de Com",
+   "seccion": "OO1",
+   "programas": [
+    "ITI"
+   ],
+   "bloques": [
+    {
+     "dia": "L",
+     "inicio": 900,
+     "fin": 959
+    },
+    {
+     "dia": "M",
+     "inicio": 900,
+     "fin": 1019
+    },
+    {
+     "dia": "V",
+     "inicio": 900,
+     "fin": 1019
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sin Choques — FCC-BUAP Otoño 2026</title>
+  <script type="module" crossorigin src="/avoid-overlap/assets/index-CTWFMCSi.js"></script>
+  <link rel="stylesheet" crossorigin href="/avoid-overlap/assets/index-DRwoPrlI.css">
+</head>
+<body>
+  <header>
+    <h1>Sin Choques</h1>
+    <p class="subtitle">Generador de horarios sin traslapes — FCC-BUAP Otoño 2026</p>
+  </header>
+
+  <main id="app">
+    <!-- Pestañas principales -->
+    <nav class="app-tabs" id="app-tabs">
+      <button class="app-tab active" data-tab="horarios">Sin Choques</button>
+      <button class="app-tab" data-tab="trayectoria">Mi trayectoria</button>
+    </nav>
+
+    <!-- ===== PESTAÑA: Sin Choques ===== -->
+    <div id="tab-horarios" class="tab-panel">
+    <!-- Selector de carrera -->
+    <div class="section-block">
+      <label>Carrera</label>
+      <div class="career-tabs" id="career-tabs">
+        <button class="career-tab active" data-career="CCO">CCO</button>
+        <button class="career-tab" data-career="ICC">ICC</button>
+        <button class="career-tab" data-career="ITI">ITI</button>
+      </div>
+    </div>
+
+    <!-- Buscador de materias -->
+    <div class="section-block">
+      <label for="subject-input">Materias</label>
+      <div class="search-wrap">
+        <input
+          type="text"
+          id="subject-input"
+          placeholder="Buscar materia…"
+          autocomplete="off"
+        />
+        <span class="search-icon" aria-hidden="true">⌕</span>
+        <div id="suggestions" class="hidden" role="listbox"></div>
+      </div>
+    </div>
+
+    <!-- Chips de materias seleccionadas -->
+    <div class="section-block">
+      <label>Seleccionadas</label>
+      <div class="chips-wrap" id="chips-wrap">
+        <span class="status-msg" id="chips-empty">Ninguna materia elegida aún</span>
+      </div>
+    </div>
+
+    <!-- Preferencias -->
+    <div class="section-block">
+      <label>Preferencias</label>
+      <div class="prefs-wrap">
+        <label class="pref-item">
+          <input type="checkbox" id="pref-no-temprano" />
+          <span>Sin clases antes de 08:00</span>
+        </label>
+        <label class="pref-item">
+          <input type="checkbox" id="pref-dias-libres" />
+          <span>Preferir días libres</span>
+        </label>
+        <label class="pref-item">
+          <input type="checkbox" id="pref-sin-huecos" />
+          <span>Minimizar horas muertas</span>
+        </label>
+      </div>
+    </div>
+
+    <!-- Botón generar -->
+    <div class="section-block">
+      <button id="btn-generate" disabled>Generar horarios</button>
+    </div>
+
+    <!-- Resultados -->
+    <section id="results-section" class="hidden">
+      <div class="results-header">
+        <span class="results-count" id="results-count"></span>
+        <div class="results-nav">
+          <button class="nav-btn" id="btn-prev" disabled aria-label="Anterior">&#8592;</button>
+          <span class="nav-label" id="nav-label">1 / 1</span>
+          <button class="nav-btn" id="btn-next" disabled aria-label="Siguiente">&#8594;</button>
+        </div>
+      </div>
+
+      <!-- Cuadrícula semanal -->
+      <div class="grid-scroll">
+        <div class="week-grid" id="week-grid"></div>
+      </div>
+
+      <!-- Caja de NRC -->
+      <div class="nrc-box">
+        <div class="nrc-box-header">
+          <span class="nrc-box-title">NRC para inscripción</span>
+          <button id="btn-copy">Copiar</button>
+        </div>
+        <div class="nrc-list" id="nrc-list"></div>
+      </div>
+    </section>
+    </div><!-- /tab-horarios -->
+
+    <!-- ===== PESTAÑA: Mi trayectoria ===== -->
+    <div id="tab-trayectoria" class="tab-panel hidden">
+      <!-- Barra de avance -->
+      <div class="section-block">
+        <label>Avance de carrera (ICC)</label>
+        <div class="progress-bar-wrap">
+          <div class="progress-bar" id="progress-bar"></div>
+        </div>
+        <div class="progress-info" id="progress-info">0 créditos · 0%</div>
+      </div>
+
+      <!-- Hitos -->
+      <div class="hitos-wrap" id="hitos-wrap"></div>
+
+      <!-- Advertencia de créditos -->
+      <div id="creditos-warning" class="creditos-warning hidden">
+        ⚠️ La selección actual supera el máximo de créditos por semestre.
+      </div>
+
+      <!-- Semestres con checkboxes -->
+      <div id="trayectoria-semestres"></div>
+    </div><!-- /tab-trayectoria -->
+  </main>
+
+  <footer id="app-footer"></footer>
+
+</body>
+</html>
