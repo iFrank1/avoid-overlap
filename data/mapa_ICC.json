@@ -1,0 +1,507 @@
+{
+ "programa": "ICC",
+ "nombre": "Ingeniería en Ciencias de la Computación",
+ "fuente": "Mapa curricular gráfico ICC, Facultad de Ciencias de la Computación BUAP (MAPAS_GRÁFICOS_ICC.pdf)",
+ "creditos": {
+  "basico": 126,
+  "formativoMin": 161,
+  "formativoMax": 184,
+  "totalMin": 287
+ },
+ "maxCreditosSemestre": 40,
+ "hitos": [
+  {
+   "nombre": "Vinculación e Integración Social",
+   "porcentajeCreditos": 70
+  }
+ ],
+ "nota": "Transcrito del mapa gráfico. Las materias con verificar:true tienen flechas o conectores ambiguos en el PDF.",
+ "materias": [
+  {
+   "id": "programacion-basica",
+   "nombre": "Programación Básica",
+   "semestre": 1,
+   "creditos": 6,
+   "requisitos": [],
+   "area": "obligatoria"
+  },
+  {
+   "id": "ingenieria-social",
+   "nombre": "Ingeniería Social",
+   "semestre": 1,
+   "creditos": 6,
+   "requisitos": [],
+   "area": "obligatoria"
+  },
+  {
+   "id": "fundamentos-de-matematicas",
+   "nombre": "Fundamentos de Matemáticas",
+   "semestre": 1,
+   "creditos": 6,
+   "requisitos": [],
+   "area": "obligatoria"
+  },
+  {
+   "id": "algebra-superior-aplicada",
+   "nombre": "Álgebra Superior Aplicada",
+   "semestre": 1,
+   "creditos": 6,
+   "requisitos": [],
+   "area": "obligatoria"
+  },
+  {
+   "id": "ingles-i",
+   "nombre": "Inglés I",
+   "semestre": 1,
+   "creditos": 4,
+   "requisitos": [],
+   "area": "ingles"
+  },
+  {
+   "id": "programacion-avanzada",
+   "nombre": "Programación Avanzada",
+   "semestre": 2,
+   "creditos": 6,
+   "requisitos": [
+    "programacion-basica"
+   ],
+   "area": "obligatoria"
+  },
+  {
+   "id": "fisica",
+   "nombre": "Física",
+   "semestre": 2,
+   "creditos": 6,
+   "requisitos": [],
+   "area": "obligatoria"
+  },
+  {
+   "id": "calculo-diferencial-con-aplicaciones",
+   "nombre": "Cálculo Diferencial con Aplicaciones",
+   "semestre": 2,
+   "creditos": 6,
+   "requisitos": [
+    "fundamentos-de-matematicas"
+   ],
+   "area": "obligatoria"
+  },
+  {
+   "id": "algebra-lineal-con-aplicaciones",
+   "nombre": "Álgebra Lineal con Aplicaciones",
+   "semestre": 2,
+   "creditos": 6,
+   "requisitos": [
+    "algebra-superior-aplicada"
+   ],
+   "area": "obligatoria"
+  },
+  {
+   "id": "introduccion-a-la-formacion-general-universitaria",
+   "nombre": "Introducción a la Formación General Universitaria",
+   "semestre": 2,
+   "creditos": 4,
+   "requisitos": [],
+   "area": "formacion-general"
+  },
+  {
+   "id": "ingles-ii",
+   "nombre": "Inglés II",
+   "semestre": 2,
+   "creditos": 4,
+   "requisitos": [
+    "ingles-i"
+   ],
+   "area": "ingles"
+  },
+  {
+   "id": "estructuras-de-datos-y-sus-aplicaciones",
+   "nombre": "Estructuras de Datos y sus Aplicaciones",
+   "semestre": 3,
+   "creditos": 6,
+   "requisitos": [
+    "programacion-avanzada"
+   ],
+   "area": "obligatoria"
+  },
+  {
+   "id": "calculo-integral-con-aplicaciones",
+   "nombre": "Cálculo Integral con Aplicaciones",
+   "semestre": 3,
+   "creditos": 6,
+   "requisitos": [
+    "calculo-diferencial-con-aplicaciones"
+   ],
+   "area": "obligatoria"
+  },
+  {
+   "id": "matematicas-discretas-y-sus-aplicaciones",
+   "nombre": "Matemáticas Discretas y sus Aplicaciones",
+   "semestre": 3,
+   "creditos": 6,
+   "requisitos": [
+    "algebra-lineal-con-aplicaciones",
+    "ingenieria-social"
+   ],
+   "area": "obligatoria",
+   "verificar": true
+  },
+  {
+   "id": "circuitos-electricos",
+   "nombre": "Circuitos Eléctricos",
+   "semestre": 3,
+   "creditos": 6,
+   "requisitos": [
+    "fisica",
+    "algebra-superior-aplicada"
+   ],
+   "area": "obligatoria"
+  },
+  {
+   "id": "lenguaje-de-bajo-nivel",
+   "nombre": "Lenguaje de Bajo Nivel",
+   "semestre": 3,
+   "creditos": 6,
+   "requisitos": [
+    "programacion-avanzada"
+   ],
+   "area": "obligatoria"
+  },
+  {
+   "id": "ingles-iii",
+   "nombre": "Inglés III",
+   "semestre": 3,
+   "creditos": 4,
+   "requisitos": [
+    "ingles-ii"
+   ],
+   "area": "ingles"
+  },
+  {
+   "id": "logica-matematica-aplicada",
+   "nombre": "Lógica Matemática Aplicada",
+   "semestre": 4,
+   "creditos": 6,
+   "requisitos": [
+    "estructuras-de-datos-y-sus-aplicaciones"
+   ],
+   "area": "obligatoria"
+  },
+  {
+   "id": "ecuaciones-diferenciales",
+   "nombre": "Ecuaciones Diferenciales",
+   "semestre": 4,
+   "creditos": 6,
+   "requisitos": [
+    "calculo-integral-con-aplicaciones"
+   ],
+   "area": "obligatoria"
+  },
+  {
+   "id": "circuitos-electronicos",
+   "nombre": "Circuitos Electrónicos",
+   "semestre": 4,
+   "creditos": 6,
+   "requisitos": [
+    "circuitos-electricos"
+   ],
+   "area": "obligatoria"
+  },
+  {
+   "id": "graficacion",
+   "nombre": "Graficación",
+   "semestre": 4,
+   "creditos": 6,
+   "requisitos": [
+    "estructuras-de-datos-y-sus-aplicaciones"
+   ],
+   "area": "obligatoria",
+   "verificar": true
+  },
+  {
+   "id": "formacion-general-disciplinaria",
+   "nombre": "Formación General Disciplinaria",
+   "semestre": 4,
+   "creditos": 4,
+   "requisitos": [
+    "introduccion-a-la-formacion-general-universitaria"
+   ],
+   "area": "formacion-general"
+  },
+  {
+   "id": "ingles-iv",
+   "nombre": "Inglés IV",
+   "semestre": 4,
+   "creditos": 4,
+   "requisitos": [
+    "ingles-iii"
+   ],
+   "area": "ingles"
+  },
+  {
+   "id": "analisis-y-diseno-de-algoritmos",
+   "nombre": "Análisis y Diseño de Algoritmos",
+   "semestre": 5,
+   "creditos": 6,
+   "requisitos": [
+    "graficacion"
+   ],
+   "area": "obligatoria",
+   "verificar": true
+  },
+  {
+   "id": "probabilidad-y-estadistica",
+   "nombre": "Probabilidad y Estadística",
+   "semestre": 5,
+   "creditos": 6,
+   "requisitos": [
+    "ecuaciones-diferenciales"
+   ],
+   "area": "obligatoria"
+  },
+  {
+   "id": "sistemas-operativos-i",
+   "nombre": "Sistemas Operativos I",
+   "semestre": 5,
+   "creditos": 6,
+   "requisitos": [
+    "logica-matematica-aplicada",
+    "ingenieria-social"
+   ],
+   "area": "obligatoria",
+   "verificar": true
+  },
+  {
+   "id": "diseno-digital",
+   "nombre": "Diseño Digital",
+   "semestre": 5,
+   "creditos": 6,
+   "requisitos": [
+    "circuitos-electronicos",
+    "matematicas-discretas-y-sus-aplicaciones"
+   ],
+   "area": "obligatoria"
+  },
+  {
+   "id": "formacion-general-profesional",
+   "nombre": "Formación General Profesional",
+   "semestre": 5,
+   "creditos": 4,
+   "requisitos": [],
+   "area": "formacion-general"
+  },
+  {
+   "id": "ingenieria-de-software-i",
+   "nombre": "Ingeniería de Software I",
+   "semestre": 6,
+   "creditos": 6,
+   "requisitos": [
+    "analisis-y-diseno-de-algoritmos"
+   ],
+   "area": "obligatoria"
+  },
+  {
+   "id": "bases-de-datos",
+   "nombre": "Bases de Datos",
+   "semestre": 6,
+   "creditos": 6,
+   "requisitos": [
+    "analisis-y-diseno-de-algoritmos"
+   ],
+   "area": "obligatoria",
+   "verificar": true
+  },
+  {
+   "id": "programacion-concurrente-y-paralela",
+   "nombre": "Programación Concurrente y Paralela",
+   "semestre": 6,
+   "creditos": 6,
+   "requisitos": [
+    "analisis-y-diseno-de-algoritmos"
+   ],
+   "area": "obligatoria"
+  },
+  {
+   "id": "sistemas-operativos-ii",
+   "nombre": "Sistemas Operativos II",
+   "semestre": 6,
+   "creditos": 6,
+   "requisitos": [
+    "sistemas-operativos-i"
+   ],
+   "area": "obligatoria"
+  },
+  {
+   "id": "arquitectura-de-computadoras",
+   "nombre": "Arquitectura de Computadoras",
+   "semestre": 6,
+   "creditos": 6,
+   "requisitos": [
+    "diseno-digital",
+    "lenguaje-de-bajo-nivel"
+   ],
+   "area": "obligatoria"
+  },
+  {
+   "id": "optativa-i",
+   "nombre": "Optativa I",
+   "semestre": 6,
+   "creditos": 6,
+   "requisitos": [],
+   "area": "optativa"
+  },
+  {
+   "id": "mineria-de-datos",
+   "nombre": "Minería de Datos",
+   "semestre": 7,
+   "creditos": 6,
+   "requisitos": [
+    "bases-de-datos",
+    "probabilidad-y-estadistica"
+   ],
+   "area": "obligatoria",
+   "verificar": true
+  },
+  {
+   "id": "control",
+   "nombre": "Control",
+   "semestre": 7,
+   "creditos": 6,
+   "requisitos": [
+    "programacion-concurrente-y-paralela",
+    "sistemas-operativos-ii",
+    "ecuaciones-diferenciales"
+   ],
+   "area": "obligatoria",
+   "verificar": true
+  },
+  {
+   "id": "modelos-de-redes",
+   "nombre": "Modelos de Redes",
+   "semestre": 7,
+   "creditos": 6,
+   "requisitos": [
+    "probabilidad-y-estadistica"
+   ],
+   "area": "obligatoria"
+  },
+  {
+   "id": "gestion-de-proyectos-innovadores",
+   "nombre": "Gestión de Proyectos Innovadores",
+   "semestre": 7,
+   "creditos": 5,
+   "requisitos": [
+    "ingenieria-de-software-i"
+   ],
+   "area": "obligatoria"
+  },
+  {
+   "id": "vinculacion-e-integracion-social",
+   "nombre": "Vinculación e Integración Social",
+   "semestre": 7,
+   "creditos": 4,
+   "requisitos": [],
+   "area": "practica",
+   "requisitoPorcentaje": 70
+  },
+  {
+   "id": "inteligencia-artificial-i",
+   "nombre": "Inteligencia Artificial I",
+   "semestre": 8,
+   "creditos": 6,
+   "requisitos": [
+    "mineria-de-datos"
+   ],
+   "area": "obligatoria"
+  },
+  {
+   "id": "programacion-distribuida",
+   "nombre": "Programación Distribuida",
+   "semestre": 8,
+   "creditos": 6,
+   "requisitos": [
+    "bases-de-datos",
+    "programacion-concurrente-y-paralela"
+   ],
+   "area": "obligatoria",
+   "verificar": true
+  },
+  {
+   "id": "desarrollo-de-sistemas-web",
+   "nombre": "Desarrollo de Sistemas Web",
+   "semestre": 8,
+   "creditos": 6,
+   "requisitos": [
+    "control"
+   ],
+   "area": "obligatoria"
+  },
+  {
+   "id": "redes-de-computadoras",
+   "nombre": "Redes de Computadoras",
+   "semestre": 8,
+   "creditos": 6,
+   "requisitos": [
+    "modelos-de-redes"
+   ],
+   "area": "obligatoria"
+  },
+  {
+   "id": "sistemas-empotrados",
+   "nombre": "Sistemas Empotrados",
+   "semestre": 8,
+   "creditos": 6,
+   "requisitos": [
+    "gestion-de-proyectos-innovadores"
+   ],
+   "area": "obligatoria"
+  },
+  {
+   "id": "optativa-ii",
+   "nombre": "Optativa II",
+   "semestre": 8,
+   "creditos": 6,
+   "requisitos": [],
+   "area": "optativa"
+  },
+  {
+   "id": "administracion-de-redes",
+   "nombre": "Administración de Redes",
+   "semestre": 9,
+   "creditos": 6,
+   "requisitos": [
+    "redes-de-computadoras"
+   ],
+   "area": "obligatoria"
+  },
+  {
+   "id": "desarrollo-de-aplicaciones-moviles",
+   "nombre": "Desarrollo de Aplicaciones Móviles",
+   "semestre": 9,
+   "creditos": 6,
+   "requisitos": [
+    "desarrollo-de-sistemas-web"
+   ],
+   "area": "obligatoria"
+  },
+  {
+   "id": "sistemas-de-hardware-software",
+   "nombre": "Sistemas de Hardware/Software",
+   "semestre": 9,
+   "creditos": 7,
+   "requisitos": [
+    "sistemas-empotrados"
+   ],
+   "area": "obligatoria"
+  },
+  {
+   "id": "practica-profesional",
+   "nombre": "Práctica Profesional",
+   "semestre": 9,
+   "creditos": 15,
+   "requisitos": [
+    "vinculacion-e-integracion-social"
+   ],
+   "area": "practica"
+  }
+ ]
+}
