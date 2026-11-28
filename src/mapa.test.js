@@ -12,6 +12,16 @@ const mapaSimple = {
   ],
 };
 
+// Fixture con requisitoPorcentaje (simula Vinculación)
+const mapaPorcentaje = {
+  creditos: { totalMin: 20 },
+  materias: [
+    { id: 'x', nombre: 'Materia Base', semestre: 1, creditos: 6, requisitos: [], area: 'obligatoria' },
+    { id: 'y', nombre: 'Materia Base 2', semestre: 1, creditos: 8, requisitos: [], area: 'obligatoria' },
+    { id: 'vinc', nombre: 'Vinculación', semestre: 7, creditos: 4, requisitos: [], area: 'practica', requisitoPorcentaje: 70 },
+  ],
+};
+
 // ===== estado =====
 describe('estado', () => {
   it('aprobada si el id está en aprobadas', () => {
@@ -28,6 +38,16 @@ describe('estado', () => {
 
   it('disponible si no tiene requisitos y no está aprobada', () => {
     expect(estado('a', mapaSimple, [])).toBe('disponible');
+  });
+
+  it('bloqueada con requisitoPorcentaje cuando créditos son 0', () => {
+    // 0 créditos < 70% de 20 → bloqueada
+    expect(estado('vinc', mapaPorcentaje, [])).toBe('bloqueada');
+  });
+
+  it('disponible con requisitoPorcentaje al superar el 70%', () => {
+    // x(6) + y(8) = 14 créditos = 70% de 20 → disponible
+    expect(estado('vinc', mapaPorcentaje, ['x', 'y'])).toBe('disponible');
   });
 });
 

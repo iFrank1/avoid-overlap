@@ -2,7 +2,8 @@
 import { generarHorarios } from './scheduler.js';
 import { disponibles, avance, excedeCreditos, cargarAprobadas, guardarAprobadas } from './trayectoria.js';
 import { initMapaUI } from './mapaUI.js';
-import { normalizar } from './mapa.js';
+import { normalizar, estado as estadoMapa } from './mapa.js';
+import mapaICC from '../public/data/mapa_ICC.json';
 
 // ===== Constantes =====
 // En el PDF oficial de la FCC, miércoles = 'A'
@@ -141,6 +142,18 @@ Promise.all([
     `<p class="status-msg">Error al cargar datos: ${err.message}</p>`;
 });
 
+// Cuando el mapa cambia aprobadas, refrescar sugerencias del buscador
+window.addEventListener('aprobadas-cambiaron', () => {
+  const q = subjectInput.value.trim().toLowerCase();
+  if (!q) return;
+  const materias = materiasDeCarrera(selectedCareer);
+  const trayInfo = materiasDisponiblesICC();
+  const matches = materias
+    .filter((m) => m.toLowerCase().includes(q) && !selectedMaterias.includes(m))
+    .slice(0, 14);
+  renderSuggestions(matches, trayInfo);
+});
+
 // ===== Footer =====
 function renderFooter() {
   appFooter.innerHTML =
@@ -181,14 +194,20 @@ careerTabsEl.addEventListener('click', (e) => {
 
 // ===== Buscador =====
 
-/** Devuelve las materias disponibles según trayectoria (si hay plan ICC activo) */
+/** Lee las aprobadas del mapa desde localStorage */
+function cargarAprobadasMapa() {
+  try {
+    return JSON.parse(localStorage.getItem('aprobadasMapa') || '[]');
+  } catch {
+    return [];
+  }
+}
+
+/** Devuelve info de candados del mapa para ICC */
 function materiasDisponiblesICC() {
-  if (!planICC || selectedCareer !== 'ICC') return null;
-  const dispClaves = new Set(disponibles(planICC, aprobadas));
-  // Map clave→nombre para lookup rápido
-  const claveToNombre = new Map(planICC.materias.map((m) => [m.clave, m.nombre]));
-  const claveToRequisito = new Map(planICC.materias.map((m) => [m.clave, m.requisito ?? (m.requisitos || [])[0]]));
-  return { dispClaves, claveToNombre, claveToRequisito };
+  if (selectedCareer !== 'ICC') return null;
+  const aprobadasMapa = cargarAprobadasMapa();
+  return { aprobadasMapa };
 }
 
 subjectInput.addEventListener('input', () => {
@@ -233,16 +252,28 @@ function renderSuggestions(materias, trayInfo = null) {
   if (!materias.length) { hideSuggestions(); return; }
   suggestionsEl.innerHTML = materias.map((m) => {
     if (trayInfo) {
-      // Buscar la clave que corresponde a este nombre de materia
-      const entrada = planICC.materias.find((e) => e.nombre === m);
-      if (entrada && !trayInfo.dispClaves.has(entrada.clave)) {
-        // Bloqueada: buscar nombre del requisito faltante
-        const reqClave = trayInfo.claveToRequisito.get(entrada.clave);
-        const reqNombre = reqClave ? (trayInfo.claveToNombre.get(reqClave) || reqClave) : '';
-        return `<div class="suggestion-item bloqueada" role="option" data-materia="" aria-disabled="true">` +
-          `<span class="lock-icon">🔒</span>${m}` +
-          (reqNombre ? `<span class="requisito-hint">· req: ${reqNombre}</span>` : '') +
-          `</div>`;
+      // Buscar la materia en el mapa por nombre normalizado
+      const normedM = normalizar(m);
+      const entradaMapa = mapaICC.materias.find((e) => normalizar(e.nombre) === normedM);
+      if (entradaMapa) {
+        const est = estadoMapa(entradaMapa.id, mapaICC, trayInfo.aprobadasMapa);
+        if (est === 'bloqueada') {
+          // Buscar nombre del primer requisito no cumplido (o hito de porcentaje)
+          let reqNombre = '';
+          if (entradaMapa.requisitoPorcentaje != null) {
+            reqNombre = `${entradaMapa.requisitoPorcentaje}% de créditos`;
+          } else {
+            const reqId = entradaMapa.requisitos.find((r) => !trayInfo.aprobadasMapa.includes(r));
+            if (reqId) {
+              const reqMat = mapaICC.materias.find((e) => e.id === reqId);
+              reqNombre = reqMat ? reqMat.nombre : reqId;
+            }
+          }
+          return `<div class="suggestion-item bloqueada" role="option" data-materia="" aria-disabled="true">` +
+            `<span class="lock-icon">🔒</span>${m}` +
+            (reqNombre ? `<span class="requisito-hint">· req: ${reqNombre}</span>` : '') +
+            `</div>`;
+        }
       }
     }
     return `<div class="suggestion-item" role="option" data-materia="${m}">${m}</div>`;

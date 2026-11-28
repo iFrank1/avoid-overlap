@@ -12,7 +12,12 @@ export function estado(id, mapa, aprobadas) {
   const materia = mapa.materias.find((m) => m.id === id);
   if (!materia) return 'bloqueada';
   const cumple = materia.requisitos.every((req) => aprobadas.includes(req));
-  return cumple ? 'disponible' : 'bloqueada';
+  if (!cumple) return 'bloqueada';
+  if (materia.requisitoPorcentaje != null) {
+    const { creditos } = resumen(mapa, aprobadas);
+    if (creditos < mapa.creditos.totalMin * (materia.requisitoPorcentaje / 100)) return 'bloqueada';
+  }
+  return 'disponible';
 }
 
 /**

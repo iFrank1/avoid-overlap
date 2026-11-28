@@ -181,6 +181,7 @@ function crearBotonMateria(mat) {
       aprobadas.push(mat.id);
     }
     guardarAprobadas();
+    window.dispatchEvent(new CustomEvent('aprobadas-cambiaron'));
     renderMapa();
   });
 
