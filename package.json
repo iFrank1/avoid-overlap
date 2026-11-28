@@ -1,0 +1,13 @@
+{
+  "name": "sin-choques",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "test": "node --test tests/"
+  },
+  "devDependencies": {
+    "vite": "^5.4.0"
+  }
+}
